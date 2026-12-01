@@ -1,0 +1,2151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After Age 50: Avoid Drinking Plain Water This Way — Bilingual Study App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['"Lora"', 'Georgia', 'serif']
+          },
+          colors: {
+            brand: {
+              50: '#eef9f8',
+              100: '#d4f1ee',
+              200: '#ade3df',
+              300: '#76cfc9',
+              400: '#3db3ad',
+              500: '#1f9691',
+              600: '#177977',
+              700: '#166161',
+              800: '#164d4e',
+              900: '#164142',
+              950: '#0a2526'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      font-size: 19px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Smooth View Transitions */
+    .view-enter {
+      animation: viewFadeSlide 300ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes viewFadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Variable-Height 3D Flip Card (Zero Layout Jitter via Grid Overlap) */
+    .flip-scene {
+      perspective: 1800px;
+    }
+    .flip-card-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      transform-style: preserve-3d;
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+    }
+    .flip-card-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      grid-area: 1 / 1;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .flip-face-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Ensure hidden face does not capture clicks or focus */
+    .flip-card-inner:not(.is-flipped) .flip-face-back {
+      pointer-events: none;
+    }
+    .flip-card-inner.is-flipped .flip-face-front {
+      pointer-events: none;
+    }
+
+    /* Heading cross-fade animation */
+    .heading-fade {
+      animation: subtleFade 260ms ease-out;
+    }
+    @keyframes subtleFade {
+      from {
+        opacity: 0;
+        transform: translateY(3px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Glossary Vietnamese reveal transition */
+    .vi-reveal-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+      opacity: 0;
+    }
+    .vi-reveal-panel.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .vi-reveal-inner {
+      overflow: hidden;
+    }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+      .flip-card-inner {
+        transition: opacity 200ms ease;
+        transform: none !important;
+      }
+      .flip-card-inner:not(.is-flipped) .flip-face-back,
+      .flip-card-inner.is-flipped .flip-face-front {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .flip-card-inner:not(.is-flipped) .flip-face-front,
+      .flip-card-inner.is-flipped .flip-face-back {
+        opacity: 1;
+        visibility: visible;
+        transform: none !important;
+      }
+      .view-enter {
+        animation: none;
+      }
+    }
+
+    /* Accessible Focus Ring */
+    button:focus-visible,
+    a:focus-visible,
+    [tabindex="0"]:focus-visible {
+      outline: 3px solid #1f9691;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+  <!-- Persistent Top Navigation Bar -->
+  <header id="top-nav" class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md transition-colors duration-300">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between gap-2 sm:gap-4">
+      <!-- Left: Back to Overview (Subpages) or App Brand (Overview) -->
+      <div class="flex items-center gap-2 min-w-0">
+        <button
+          id="nav-back-btn"
+          type="button"
+          class="hidden items-center gap-1.5 px-3 py-2 rounded-xl text-sm sm:text-base font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors duration-200 cursor-pointer shrink-0"
+          aria-label="Back to Overview"
+        >
+          <span aria-hidden="true">←</span>
+          <span class="hidden sm:inline">Back to Overview</span>
+          <span class="sm:hidden">Overview</span>
+        </button>
+
+        <a
+          id="nav-brand"
+          href="#overview"
+          class="flex items-center gap-2.5 text-brand-700 dark:text-brand-300 font-bold text-base sm:text-lg tracking-tight truncate"
+        >
+          <span class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center text-sm font-bold shrink-0 shadow-sm">50+</span>
+          <span class="truncate">Bilingual Reader</span>
+        </a>
+      </div>
+
+      <!-- Right: Global EN/VI Switch, Glossary Jump, Light/Dark Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <!-- Global EN/VI Segmented Toggle -->
+        <div
+          class="inline-flex items-center p-1 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+          role="group"
+          aria-label="Global Language Toggle"
+        >
+          <button
+            id="global-lang-en"
+            type="button"
+            class="px-2.5 sm:px-3 py-1 rounded-lg text-xs sm:text-sm font-bold transition-all duration-200 cursor-pointer"
+          >
+            EN
+          </button>
+          <button
+            id="global-lang-vi"
+            type="button"
+            class="px-2.5 sm:px-3 py-1 rounded-lg text-xs sm:text-sm font-bold transition-all duration-200 cursor-pointer"
+          >
+            VI
+          </button>
+        </div>
+
+        <!-- Glossary Quick Jump -->
+        <button
+          id="nav-glossary-btn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-50 text-amber-800 hover:bg-amber-100 border border-amber-200 dark:bg-amber-950/50 dark:text-amber-200 dark:border-amber-800/70 dark:hover:bg-amber-900/60 transition-colors duration-200 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>Glossary</span>
+        </button>
+
+        <!-- Light/Dark Mode Toggle -->
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-amber-300 transition-colors duration-200 cursor-pointer"
+          aria-label="Toggle Light and Dark Mode"
+          title="Toggle Light / Dark Mode"
+        >
+          <!-- Sun Icon (shown in Dark Mode) -->
+          <svg id="icon-sun" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+          </svg>
+          <!-- Moon Icon (shown in Light Mode) -->
+          <svg id="icon-moon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic SPA Container -->
+  <main id="app-root" class="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <!-- Rendered dynamically by JS -->
+  </main>
+
+  <!-- Subtle Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500 dark:text-slate-400">
+      <p>Interactive Bilingual Reader · EN-01 &amp; SRT-VN</p>
+      <p>Click any paragraph card to flip between English &amp; Vietnamese</p>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. VERBATIM BILINGUAL DOCUMENT DATA (EN-01 & SRT-VN)
+    // =========================================================================
+    const DOCUMENT_META = {
+      titleEn: "After Age 50: Avoid Drinking Plain Water This Way",
+      subtitleEn: "Transcript — Dr. Nguyen Minh Tam",
+      titleVi: "Sau Tuổi 50: Tránh Uống Nước Trắng Theo Cách Này",
+      subtitleVi: "Bản ghi lời thoại — Bác sĩ Nguyễn Minh Tâm"
+    };
+
+    const SECTIONS = [
+      {
+        id: "section-1",
+        badge: "01",
+        tagEn: "Overview",
+        tagVi: "Mở đầu",
+        titleEn: "Introduction: Drinking Enough Water vs. Drinking Water the Right Way",
+        titleVi: "Mở đầu: Uống đủ nước và uống đúng nước",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "Are you drinking 6, 7, or even 8 glasses of water every day? I bet many of you are nodding right now. Yet your hands and feet are still cold, you still feel exhausted every afternoon, and your head still feels heavy, forgetful, and not as sharp as it used to be. And your doctor tells you your test results are normal—nothing to worry about.",
+            vi: "Quý vị có đang uống đủ 6, 7, thậm chí 8 ly nước mỗi ngày không? Tôi cá là nhiều người đang gật đầu. Nhưng quý vị vẫn bị lạnh tay, lạnh chân, vẫn mệt mỏi mỗi chiều, vẫn thấy đầu óc nặng nề, hay quên, không tỉnh táo như trước. Và bác sĩ bảo xét nghiệm bình thường, không có gì đáng lo."
+          },
+          {
+            type: "paragraph",
+            en: "Today, I need to be completely candid with you about something most doctors—myself included—never have enough time to explain during a 15-minute appointment. <strong>Drinking enough water and drinking water the right way are two completely different things.</strong> And after age 50, that difference doesn't just affect whether you feel tired or not. It affects your blood circulation, your brain function, and your risk of stroke every single morning when you wake up.",
+            vi: "Hôm nay tôi cần nói thẳng với quý vị một điều mà hầu hết bác sĩ, kể cả tôi, không bao giờ có đủ thời gian giải thích trong 15 phút khám bệnh. <strong>Uống đủ nước và uống đúng nước là hai chuyện hoàn toàn khác nhau.</strong> Và sau 50 tuổi, sự khác biệt đó không chỉ ảnh hưởng đến việc quý vị có thấy mệt hay không. Nó ảnh hưởng đến tuần hoàn máu, đến chức năng não, đến nguy cơ đột quỵ của quý vị mỗi sáng quý vị thức dậy."
+          },
+          {
+            type: "paragraph",
+            en: "Stay until the end of this video, because secret number one—the one almost nobody does right—takes less than 60 seconds a day. Yet what I have seen it do for my patients is something I simply can't stay silent about any longer.",
+            vi: "Ở lại đến cuối video này vì bí quyết số một, thứ gần như không ai làm đúng, chỉ mất chưa đầy 60 giây mỗi ngày. Nhưng những gì tôi đã thấy nó làm được với bệnh nhân của mình là điều tôi không thể im lặng thêm nữa."
+          },
+          {
+            type: "paragraph",
+            en: "Hello, everyone. I’m Dr. Nguyen Minh Tam. For the past 10 years, I have worked with older adults in the field of cardiology and vascular health. What I am about to share with you today isn't information I made up. It has been researched and published in reputable international medical journals. Yet it almost never reaches the people who need to hear it most: adults over 50 who are trying to take care of their health every day by drinking plenty of water, without realizing where they are going wrong.",
+            vi: "Xin chào cô bác. Tôi là bác sĩ Nguyễn Minh Tâm. Hơn 10 năm qua, tôi làm việc với người cao tuổi trong lĩnh vực tim mạch và tuần hoàn. Và điều tôi sắp chia sẻ hôm nay không phải là thông tin tôi tự nghĩ ra. Nó đã được nghiên cứu, đã được đăng trên các tạp chí y khoa uy tín quốc tế. Nhưng nó hầu như không bao giờ đến được tai người cần nghe nhất. Những người trên 50 tuổi đang cố gắng chăm sóc sức khỏe của mình mỗi ngày bằng cách uống nước thật nhiều mà không biết mình đang làm sai ở đâu."
+          },
+          {
+            type: "paragraph",
+            en: "That is why I made this video. I’m going to share five simple ways to drink water—inexpensive, requiring no medication and no hospital visits—that can noticeably improve blood circulation in people over 50. I’ll rank them from least effective to most powerful. And number one on this list is a combination I have never seen fully explained anywhere else.",
+            vi: "Đó là lý do tôi làm video này. Tôi sẽ chia sẻ năm cách uống nước đơn giản, không tốn tiền nhiều, không cần thuốc, không cần đến bệnh viện, nhưng có thể cải thiện tuần hoàn máu rõ rệt ở người trên 50 tuổi. Tôi sẽ xếp từ ít hiệu quả nhất đến mạnh nhất. Và số một trên danh sách là sự kết hợp mà tôi chưa bao giờ thấy được giải thích đầy đủ ở bất cứ đâu."
+          }
+        ]
+      },
+      {
+        id: "section-2",
+        badge: "02",
+        tagEn: "Physiology",
+        tagVi: "Sinh lý học",
+        titleEn: "Physiology After Age 50: Why Plain Water Isn’t Enough",
+        titleVi: "Cơ chế sinh lý sau tuổi 50: Tại sao nước trắng chưa đủ?",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "Before we get into the five secrets, I need you to understand one crucial thing. Because without understanding this, those five secrets will seem like nothing more than random tips.",
+            vi: "Nhưng trước khi vào năm bí quyết, tôi cần quý vị hiểu một điều quan trọng. Vì nếu không hiểu cái này, năm bí quyết kia sẽ chỉ là mấy cái mẹo vặt không hơn không kém."
+          },
+          {
+            type: "paragraph",
+            en: "Your blood is not simply a liquid. It is a living system made up of red blood cells, white blood cells, platelets, proteins, minerals, and hormones—all moving continuously through tens of thousands of kilometers of large and small blood vessels throughout your body. The inner lining of your blood vessels, called the endothelium, isn't just a passive pipe. It is a biologically active organ. It produces a substance called <strong>nitric oxide</strong>.",
+            vi: "Máu của quý vị không đơn giản chỉ là chất lỏng. Nó là một hệ thống sống gồm hồng cầu, bạch cầu, tiểu cầu, protein, khoáng chất, hormone. Tất cả đang di chuyển liên tục qua hàng chục nghìn km mạch máu lớn nhỏ trong cơ thể. Thành trong của mạch máu gọi là lớp nội mạc không chỉ là ống dẫn thụ động. Nó là một cơ quan hoạt động sinh học. Nó sản xuất một chất gọi là <strong>nitric oxide</strong>."
+          },
+          {
+            type: "paragraph",
+            en: "What is nitric oxide? Put simply, it is the signal that opens the door for your blood vessels. When nitric oxide is strong enough, your blood vessels dilate, blood flows effortlessly, and oxygen is delivered promptly and abundantly to every muscle, every brain cell, and all the way down to your fingertips and toes. That is why younger people rarely suffer from cold hands, unexplained fatigue, or frequent forgetfulness.",
+            vi: "Nitric oxide là gì? Hiểu đơn giản thôi, đó là tín hiệu mở cửa cho mạch máu. Khi nitric oxide hoạt động đủ mạnh, mạch máu giãn ra, máu chảy dễ dàng, oxy được vận chuyển đến từng cơ bắp, từng tế bào não, đến tận ngón tay, ngón chân đầy đủ, kịp thời. Đó là lý do người trẻ ít khi bị lạnh tay, ít khi mệt mỏi vô cớ, ít khi hay quên."
+          },
+          {
+            type: "subheading",
+            en: "Three Changes That Happen Simultaneously After Age 50",
+            vi: "Ba thay đổi xảy ra cùng lúc sau 50 tuổi"
+          },
+          {
+            type: "paragraph",
+            en: "After age 50, however, three things happen at the exact same time—and they compound one another in a way few people ever explain to you.",
+            vi: "Nhưng sau 50 tuổi, ba thứ xảy ra cùng một lúc và chúng cộng hưởng với nhau theo cách không mấy ai nói cho quý vị nghe."
+          },
+          {
+            type: "bullet",
+            en: "<strong>First</strong>, your body produces less and less nitric oxide. Blood vessels dilate more slowly and with greater difficulty. Blood pressure tends to creep upward because the vessels can no longer relax properly.",
+            vi: "<strong>Thứ nhất</strong>, cơ thể sản xuất ngày càng ít nitric oxide hơn. Mạch máu giãn ra chậm hơn, khó hơn. Huyết áp có xu hướng leo thang vì mạch máu không thể thư giãn đúng mức."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Second</strong>, your blood becomes slightly thicker. Red blood cells gradually lose their flexibility, making it harder for them to squeeze through tiny capillaries as easily as before. Your heart has to work harder to push blood out to distant extremities like your feet, fingertips, and brain.",
+            vi: "<strong>Thứ hai</strong>, máu đặc hơn một chút. Hồng cầu mất dần sự linh hoạt, chúng không uốn éo qua các mao mạch nhỏ dễ dàng như trước. Tim phải làm việc nhiều hơn để đẩy máu đến được các vùng xa như bàn chân, đầu ngón tay và não bộ."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Third</strong>—and this is the most dangerous part—your total plasma volume, which is the liquid portion of your blood, decreases. Your kidneys become less efficient at retaining water. And your sense of thirst—the normal signal reminding you to drink—gradually dulls with age.",
+            vi: "<strong>Thứ ba</strong>, và đây là điều nguy hiểm nhất. Tổng lượng huyết tương, tức là phần nước lỏng trong máu giảm xuống. Thận giữ nước kém hiệu quả hơn. Và cảm giác khát cái tín hiệu bình thường nhắc quý vị uống nước bị tắt đi dần theo tuổi tác."
+          },
+          {
+            type: "paragraph",
+            en: "What does this mean? It means many people over 50 are living in a state of mild chronic dehydration without ever feeling thirsty. They don't know it. Their bodies don't send clear warning signs. And they just go on like that, day after day.",
+            vi: "Nghĩa là gì? Nghĩa là rất nhiều người trên 50 đang trong tình trạng thiếu nước mãn tính nhẹ mà không hề cảm thấy khát. Họ không biết. Cơ thể không báo hiệu rõ ràng. Và họ cứ thế ngày qua ngày."
+          },
+          {
+            type: "subheading",
+            en: "The Limits of Regular Plain Water",
+            vi: "Giới hạn của nước trắng thông thường"
+          },
+          {
+            type: "paragraph",
+            en: "Now, which of those three problems does regular plain water actually solve? Only one. It replenishes fluid volume—partially addressing the third problem—but it does nothing for nitric oxide and does not effectively thin the blood.",
+            vi: "Bây giờ nước trắng thông thường giải quyết được vấn đề nào trong ba vấn đề trên? Chỉ một. Nó bổ sung thể tích lỏng. Tức là giải quyết phần nào vấn đề thứ ba, nhưng nó không làm gì cho nitric oxide, không giúp máu loãng ra một cách có hiệu quả."
+          },
+          {
+            type: "paragraph",
+            en: "And here is what you need to listen to very carefully: when you drink large amounts of plain water without accompanying minerals, it actually dilutes the sodium, potassium, and magnesium in your blood. Those three minerals are not optional supplements. They are electrical switches that control whether your blood vessels constrict or relax. Dilute them, and your blood vessels constrict—making your circulation worse, not better.",
+            vi: "Và đây là điều quý vị cần nghe kỹ. Khi uống nhiều nước trắng mà không có khoáng chất đi kèm, nó thực sự pha loãng natri, kali và magiê trong máu. Ba khoáng chất đó không phải chất bổ sung tùy chọn. Chúng là những công tắc điện điều khiển việc mạch máu co lại hay giãn ra. Pha loãng chúng, mạch máu co lại, tuần hoàn kém hơn, không phải tốt hơn."
+          },
+          {
+            type: "paragraph",
+            en: "The result? You drink enough volume, yet your body doesn't circulate blood any better. Water enters your body, but the circulatory signals don't follow. And that is precisely what is happening to millions of older adults in Vietnam every single day.",
+            vi: "Kết quả uống nước đủ lượng nhưng cơ thể không tuần hoàn tốt hơn. Nước vào cơ thể nhưng tín hiệu tuần hoàn không theo. Và đó chính xác là điều đang xảy ra với hàng triệu người cao tuổi Việt Nam mỗi ngày."
+          }
+        ]
+      },
+      {
+        id: "section-3",
+        badge: "03",
+        tagEn: "Case Study",
+        tagVi: "Thực tế",
+        titleEn: "A Real-Life Story: The Case of Ms. Lan (Age 68)",
+        titleVi: "Câu chuyện thực tế: Trường hợp cô Lan (68 tuổi)",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "Let me tell you about one of my patients. I’ll call her Ms. Lan—68 years old, living in Hanoi, retired after many years as an accountant at a state-owned company. She is a careful, organized woman who is very conscientious about her health. She drank a full eight glasses of water every day, didn't drink alcohol, walked for 30 minutes every morning around a nearby park, and ate a balanced diet rich in green vegetables.",
+            vi: "Để tôi kể cho quý vị nghe về một bệnh nhân của tôi. Tôi gọi bà là cô Lan, 68 tuổi, sống ở Hà Nội, đã nghỉ hưu sau nhiều năm làm kế toán tại một công ty nhà nước. Người phụ nữ cẩn thận, ngăn nắp, rất có ý thức về sức khỏe. Cô uống đủ tám ly nước mỗi ngày. Không uống rượu bia. Đi bộ 30 phút mỗi sáng quanh công viên gần nhà. ăn uống điều độ, nhiều rau xanh."
+          },
+          {
+            type: "paragraph",
+            en: "Yet she came to see me with symptoms that had dragged on for more than two years without a satisfactory explanation. Her hands and feet were cold all day—even in the middle of Hanoi’s scorching summer. Every afternoon around 2 or 3 PM, she became so exhausted she had to lie down, unable to do anything. Her mind often felt foggy; she couldn't absorb what she read after just a short while, and she even struggled to focus while watching TV.",
+            vi: "Nhưng cô đến gặp tôi với những triệu chứng kéo dài suốt hơn 2 năm mà không ai giải thích được thỏa đáng. Tay chân lạnh cả ngày, kể cả giữa mùa hè nắng nóng Hà Nội. Mỗi chiều từ khoảng 2-3 giờ là mệt mỏi đến mức phải nằm xuống, không thể làm gì. Đầu óc hay ơ hờ, đọc sách được một lúc là không vào. Xem TV cũng thấy khó tập trung."
+          },
+          {
+            type: "paragraph",
+            en: "She had been examined at several clinics. Her blood tests were normal, her blood pressure was normal, and her echocardiogram showed no issues. Doctors told her, <em>\"You’re very healthy—it’s probably just your age.\"</em> But Ms. Lan knew her own body, and she knew this wasn't normal.",
+            vi: "Cô đã đi khám ở nhiều nơi, xét nghiệm máu bình thường, huyết áp bình thường, siêu âm tim không thấy vấn đề gì. Bác sĩ bảo, <em>\"Cô khỏe lắm, có lẽ do tuổi tác.\"</em> Nhưng cô Lan biết cơ thể mình và cô biết đây không phải bình thường."
+          },
+          {
+            type: "paragraph",
+            en: "When I sat down with her and asked in detail about how she drank water—not how much, but how, what, and when—I spotted the problem within minutes. She was drinking the right amount, but physiologically speaking for someone over 50, she was drinking it all wrong. I’ll tell you what changed for Ms. Lan after six weeks at the end of this video. Stay with me.",
+            vi: "Khi tôi ngồi nói chuyện với cô và hỏi chi tiết về cách cô uống nước, không phải uống bao nhiêu mà uống như thế nào, uống gì, uống lúc nào, tôi thấy vấn đề ngay trong vòng vài phút. Cô uống đủ lượng, nhưng cô uống sai cách theo đúng nghĩa sinh lý học sau tuổi 50. Tôi sẽ kể cho quý vị nghe điều gì thay đổi với cô Lan sau 6 tuần ở cuối video này. Hãy ở lại."
+          }
+        ]
+      },
+      {
+        id: "section-4",
+        badge: "04",
+        tagEn: "Secret #5",
+        tagVi: "Bí quyết #5",
+        titleEn: "Secret #5: Water Temperature and Timing",
+        titleVi: "Bí quyết số 5: Nhiệt độ nước và thời điểm uống",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "This is the starting point—the simplest item on the list and completely free—yet I guarantee most of you are getting this wrong every day without realizing it.",
+            vi: "Đây là điểm khởi đầu, đơn giản nhất trong danh sách, hoàn toàn miễn phí, nhưng tôi đảm bảo hầu hết quý vị đang làm sai điều này mỗi ngày mà không biết."
+          },
+          {
+            type: "subheading",
+            en: "Water Temperature",
+            vi: "Nhiệt độ của nước"
+          },
+          {
+            type: "paragraph",
+            en: "The temperature of your water and the timing of when you drink directly affect how quickly water is absorbed into your bloodstream and how it impacts your circulation.",
+            vi: "Nhiệt độ của nước và thời điểm uống ảnh hưởng trực tiếp đến tốc độ nước được hấp thu vào máu và tác động lên tuần hoàn như thế nào."
+          },
+          {
+            type: "paragraph",
+            en: "Ice-cold water from the refrigerator or an ice pitcher triggers a mild vasoconstriction reflex in the digestive tract as soon as it hits your stomach. Blood pulls away from that area, absorption slows down, and a transient constricting effect ripples further outward. For a 25-year-old, this is negligible—their blood vessels are elastic and bounce back quickly. For someone over 50, whose vessels are less elastic and whose endothelium is weaker, that temporary vasoconstriction reflex is the last thing the body needs.",
+            vi: "Nước lạnh từ tủ lạnh, từ bình đá khi vào dạ dày kích hoạt một phản xạ co mạch nhẹ ở đường tiêu hóa, máu rút bớt khỏi khu vực đó, hấp thu chậm lại và có một tác động co mạch thoáng qua lan ra xa hơn. Với người 25 tuổi, điều này không đáng kể, Mạch máu của họ linh hoạt, phục hồi nhanh. Với người trên 50 tuổi, mạch máu đã kém đàn hồi, nội mạc đã yếu hơn. Cái phản xạ co mạch tạm thời đó là điều cơ thể hoàn toàn không cần."
+          },
+          {
+            type: "paragraph",
+            en: "Water at room temperature—around 20 to 22°C—is absorbed significantly faster and does not trigger this vasoconstriction reflex. Many Vietnamese people have a habit of drinking a glass of ice water in the morning to wake up. I understand that feeling—it sounds refreshing—but for anyone over 50, especially if you experience cold hands and feet or morning dizziness, this is a habit you need to change right away.",
+            vi: "Nước ở nhiệt độ phòng khoảng 20 đến 22 độ C được hấp thu nhanh hơn đáng kể và không gây ra phản xạ co mạch này. Nhiều người Việt mình có thói quen buổi sáng uống một ly nước đá lạnh cho tỉnh ngủ. Tôi hiểu cảm giác đó. Nghe có vẻ sảng khoái nhưng với người trên 50, đặc biệt ai hay bị lạnh chân tay hay chóng mặt buổi sáng, đây là thói quen cần thay đổi ngay."
+          },
+          {
+            type: "subheading",
+            en: "Timing Before Physical Activity",
+            vi: "Thời điểm uống trước khi vận động"
+          },
+          {
+            type: "paragraph",
+            en: "Equally important is timing. Research on pre-exercise hydration in older adults shows that drinking 250 ml of room-temperature water 15 minutes before starting a walk—even just walking around the house or climbing stairs—produces significantly better peripheral blood flow than drinking while already walking or not drinking at all.¹",
+            vi: "Và quan trọng không kém, thời điểm uống. Nghiên cứu về hydration ở người cao tuổi trước khi vận động cho thấy uống 250 ml nước ở nhiệt độ phòng trước 15 phút khi bắt đầu đi bộ, dù chỉ là đi bộ quanh nhà, leo cầu thang, tạo ra lưu lượng máu ngoại vi tốt hơn đáng kể so với uống nước ngay lúc đang đi hoặc không uống gì.¹"
+          },
+          {
+            type: "paragraph",
+            en: "Why? Because your body needs time to absorb the water, raise plasma volume, and prime your blood vessels to respond to movement. If you drink while you’re already walking, absorption hasn't caught up yet, and the window of opportunity is missed. Drink 15 minutes beforehand, and your body is ready, allowing your circulation to respond far better.",
+            vi: "Tại sao? Vì cơ thể cần thời gian để hấp thu nước, nâng thể tích huyết tương và chuẩn bị mạch máu phản ứng với vận động. Uống ngay khi đang đi bộ, hấp thu chưa kịp, cơ hội bỏ qua. Uống trước 15 phút, cơ thể sẵn sàng, tuần hoàn phản ứng tốt hơn."
+          },
+          {
+            type: "paragraph",
+            en: "<strong>Practical change:</strong> Give up ice water and switch to room-temperature or warm water. And drink one glass 15 minutes before starting any activity—walking, gardening, going to the market, or climbing stairs. It costs nothing, requires no preparation, and you can start today.",
+            vi: "<strong>Thay đổi thực tế</strong>, bỏ nước lạnh, dùng nước ở nhiệt độ phòng hoặc nước ấm. Và uống một ly trước 15 phút khi bắt đầu bất kỳ hoạt động nào, đi bộ, làm vườn, ra chợ, leo cầu thang. Không tốn tiền, không cần chuẩn bị gì, bắt đầu ngay hôm nay."
+          }
+        ]
+      },
+      {
+        id: "section-5",
+        badge: "05",
+        tagEn: "Secret #4",
+        tagVi: "Bí quyết #4",
+        titleEn: "Secret #4: Adding Minerals and Electrolytes to Your Water",
+        titleVi: "Bí quyết số 4: Bổ sung khoáng chất và điện giải vào nước",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "This is where the underlying mechanism truly begins to shift.",
+            vi: "Đây là nơi cơ chế thực sự bắt đầu thay đổi."
+          },
+          {
+            type: "paragraph",
+            en: "As I explained earlier, drinking large amounts of plain water without accompanying minerals dilutes the sodium, potassium, and magnesium in your blood. Potassium and magnesium are not optional nutrients. Inside the body, they act as electrical signals controlling the smooth muscle of your blood vessel walls. When potassium and magnesium levels are adequate, vascular smooth muscle receives the signal to relax, and blood flows smoothly. When they are diluted, the smooth muscle contracts, vessels narrow, and circulation worsens.",
+            vi: "Tôi đã giải thích ở trên, nước trắng uống nhiều mà không có khoáng chất đi kèm sẽ pha loãng natri, kali, magie trong máu. Kali và magie không phải là chất dinh dưỡng bổ sung tùy chọn. Trong cơ thể, chúng hoạt động như những tín hiệu điện, kiểm soát cơ trơn của thành mạch máu. Khi kali và magie đủ, cơ trơn mạch máu nhận tín hiệu giãn ra, máu chảy tốt. Khi chúng bị pha loãng, cơ trơn mạch máu co lại, mạch hẹp hơn, tuần hoàn kém hơn."
+          },
+          {
+            type: "paragraph",
+            en: "And this is something I see in many patients: they start drinking more water out of concern for their health, only to feel worse—colder hands and feet, deeper fatigue. They have no idea why. Now you know why.",
+            vi: "Và đây là điều tôi thấy ở nhiều bệnh nhân. Họ bắt đầu uống nhiều nước hơn vì lo sức khỏe và sau đó cảm thấy tệ hơn, tay chân lạnh hơn, mệt mỏi hơn. Họ không hiểu tại sao. Bây giờ quý vị đã hiểu tại sao rồi."
+          },
+          {
+            type: "subheading",
+            en: "Simple Ways to Supplement",
+            vi: "Các cách bổ sung đơn giản"
+          },
+          {
+            type: "paragraph",
+            en: "The solution is remarkably simple and very inexpensive.",
+            vi: "Giải pháp rất đơn giản và rất rẻ tiền."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Unrefined sea salt:</strong> For every liter of water you drink during the day, add a small pinch of sea salt—not refined table salt, which is stark white and stripped down to pure sodium chloride, but unrefined gray or pale pink sea salt. It still retains over 80 trace minerals, including potassium, magnesium, calcium, and zinc. Just a small pinch between three fingertips—not to make the water salty, and not to raise your dietary sodium intake, simply to supply enough minerals for your blood vessels to function properly.",
+            vi: "<strong>Muối biển thô:</strong> Mỗi lít nước uống trong ngày, thêm một nhúm nhỏ muối biển. Không phải muối ăn thông thường đã qua tinh chế, loại trắng tinh, chỉ còn natri clorua. Mà là muối biển thô, màu xám hoặc hồng nhạt. Còn giữ được hơn 80 loại khoáng chất vi lượng, bao gồm kali, magie, canxi, kẽm. Một nhúm nhỏ thôi, bằng ba đầu ngón tay. Không phải để nước mặn, không phải để tăng lượng muối trong chế độ ăn. Chỉ là để cung cấp đủ khoáng chất cho mạch máu hoạt động đúng cách."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Fresh lime or lemon:</strong> You can also add a slice of lime or lemon to your water. Citrus provides natural potassium and helps support the function of the vascular endothelium.",
+            vi: "<strong>Chanh tươi:</strong> Ngoài ra, quý vị có thể thêm một lát chanh vào nước. Chanh cung cấp kali tự nhiên và có tác dụng hỗ trợ hoạt động của lớp nội mạc mạch máu."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Diluted fresh coconut water:</strong> Or—and this is a suggestion I especially love for Vietnamese viewers—dilute a little fresh coconut water into your daily drinking water. Coconut water is a wonderful natural source of potassium, available year-round in Vietnam and very affordable. Just 100 to 150 ml of coconut water mixed into 500 ml of plain water is plenty.",
+            vi: "<strong>Nước dừa tươi pha loãng:</strong> Hoặc, và đây là gợi ý tôi rất thích cho người Việt mình. Pha loãng một ít nước dừa tươi vào nước uống hàng ngày. Nước dừa là nguồn kali tự nhiên tuyệt vời. Người Việt mình có sẵn quanh năm, giá lại không đắt. Chỉ cần 100 đến 150 ml nước dừa pha vào 500 ml nước là đủ."
+          },
+          {
+            type: "paragraph",
+            en: "A study published in the <em>Journal of Applied Physiology</em> found that electrolyte-enhanced water improved vascular conductance and circulation in older adults significantly better than plain water over a two-week trial.² The difference lies not in how much water you drink, but in what is in that water.",
+            vi: "Một nghiên cứu đăng trên tạp chí <em>Journal of Applied Physiology</em> cho thấy, nước có bổ sung điện giải cải thiện khả năng dẫn truyền mạch máu và tuần hoàn ở người cao tuổi tốt hơn đáng kể so với nước trắng thông thường trong thử nghiệm hai tuần.² Điểm khác biệt không nằm ở lượng nước quý vị uống mà là ở thứ có trong nước đó."
+          },
+          {
+            type: "paragraph",
+            en: "I have compiled information like this—about the body’s warning signs after age 50 and the small habits that can lead to major consequences—into a guide I wrote for my patients called <em>Living Well After 50: Recognizing Danger Signs Early</em>.⁸ It isn't meant to be read like a textbook; it’s designed to help you spot the subtle signals your body is sending and know when to take action and when to see a doctor. If you’d like to check it out, the link is in the description below, or you can scan the QR code on your screen right now.",
+            vi: "Những thông tin thế này về dấu hiệu cơ thể cảnh báo sau tuổi 50 về những điều nhỏ nhoi có thể gây hậu quả lớn. Tôi đã tổng hợp lại trong một tài liệu mà tôi soạn cho bệnh nhân của mình tên là <em>Sống Khỏe Sau Tuổi 50 Nhận biết sớm dấu hiệu nguy hiểm</em>.⁸ Không phải để đọc như sách giáo khoa mà để quý vị có thể nhận ra những tín hiệu nhỏ mà cơ thể đang gửi đi và biết khi nào cần hành động, khi nào cần gặp bác sĩ. Nếu quý vị muốn tham khảo, link có trong phần mô tả bên dưới hoặc quét QR code ngay trên màn hình lúc này."
+          }
+        ]
+      },
+      {
+        id: "section-6",
+        badge: "06",
+        tagEn: "Secret #3",
+        tagVi: "Bí quyết #3",
+        titleEn: "Secret #3: Hibiscus Water (Hibiscus / Roselle)",
+        titleVi: "Bí quyết số 3: Nước hoa atiso đỏ (Hibiscus / Bụt giấm)",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "Now let’s move on to secret number three, which involves a flower that many Vietnamese people are actually drinking the wrong way. I want to go into detail here because it directly targets the very thing people over 50 are lacking most: <strong>nitric oxide.</strong>",
+            vi: "Bây giờ, tiếp tục vào bí quyết số ba thứ liên quan đến một loại hoa mà nhiều người Việt mình đang uống sai cách. Cái này tôi muốn nói kỹ vì nó liên quan trực tiếp đến thứ mà cơ thể người trên 50 tuổi đang thiếu nhất. <strong>Nitric oxide.</strong>"
+          },
+          {
+            type: "paragraph",
+            en: "In Vietnam, hibiscus—known locally as red artichoke (<em>atiso đỏ</em>) or roselle (<em>bụt giấm</em>)—is very familiar. It’s widely sold as dried tea, especially in Da Lat, the Central Highlands, and herbal markets in major cities. Many people drink it because they’ve heard it’s good for the liver, improves skin, and cools the body. None of that is wrong. What most people don't know, however, is that it is one of the most potent natural stimulators of nitric oxide production researched and confirmed by modern medicine.",
+            vi: "Ở Việt Nam mình, hoa atiso đỏ không xa lạ. Nhiều nơi bán dưới dạng trà khô, đặc biệt phổ biến ở Đà Lạt, Tây Nguyên và các chợ thảo mộc ở thành phố lớn. Trên thị trường còn gọi là hibiscus hay bụt giấm. Nhiều người uống nó vì nghe nói tốt cho gan, giúp đẹp da, mát cơ thể. Những điều đó không sai. Nhưng điều hầu hết mọi người không biết đây là một trong những chất kích thích sản xuất nitric oxide tự nhiên mạnh nhất được y học hiện đại nghiên cứu và xác nhận."
+          },
+          {
+            type: "paragraph",
+            en: "The active compounds in hibiscus—particularly anthocyanins and organic acids, which you can think of as the deep red pigments in the flower—directly stimulate nitric oxide production inside endothelial cells lining your blood vessels. Remember what I just told you: nitric oxide is the key that opens your blood vessels, the exact compound your body produces less and less of after 50. Regular plain water does not stimulate nitric oxide. Hibiscus water does.",
+            vi: "Các hợp chất hoạt tính trong hoa atiso đỏ, đặc biệt là anthocyanin và axit hữu cơ mà ta có thể hiểu là những sắc tố màu đỏ đậm trong hoa kích thích trực tiếp quá trình sản xuất nitric oxide trong tế bào nội mạc mạch máu. Nhớ lại điều tôi vừa nói, nitric oxide là chìa khóa mở cửa mạch máu, thứ mà sau 50 tuổi cơ thể sản xuất ngày càng ít đi. Nước trắng thông thường không kích thích nitric oxide. Nước atiso đỏ thì có."
+          },
+          {
+            type: "paragraph",
+            en: "A controlled clinical trial published in the <em>Journal of Nutrition</em> showed that drinking three cups of hibiscus tea daily for eight weeks reduced systolic blood pressure by an average of seven points in people with mild hypertension.³ The confirmed mechanism was endothelial nitric oxide stimulation—the exact pathway we are talking about. A separate study recorded acute improvements in blood flow within 30 minutes of drinking it.⁴",
+            vi: "Một thử nghiệm lâm sàng có đối chứng đăng trên tạp chí <em>Journal of Nutrition</em> cho thấy uống ba ly trà atiso đỏ mỗi ngày trong tám tuần làm giảm huyết áp tâm thu trung bình bảy điểm ở người có huyết áp cao nhẹ.³ Cơ chế được xác nhận là kích thích nitric oxide nội mạc, đúng con đường chúng ta đang nói đến. Một nghiên cứu riêng biệt ghi nhận cải thiện lưu lượng máu cấp tính trong vòng 30 phút sau khi uống.⁴"
+          },
+          {
+            type: "subheading",
+            en: "Optimal Preparation and Consumption",
+            vi: "Cách pha và uống tối ưu"
+          },
+          {
+            type: "paragraph",
+            en: "Here is the crucial catch: how you prepare and drink it determines most of its effectiveness. Do not drink it piping hot like regular tea, and do not drink it ice-cold. Excessively high heat breaks down part of the anthocyanins, while ice-cold temperatures slow absorption.",
+            vi: "Nhưng, và đây là điều quan trọng, cách uống quyết định phần lớn hiệu quả. Không phải uống nóng như trà thông thường, cũng không phải uống đá lạnh. Nhiệt độ quá cao phá vỡ một phần anthocyanin. Nhiệt độ quá lạnh làm chậm hấp thu."
+          },
+          {
+            type: "paragraph",
+            en: "<strong>Optimal preparation:</strong> Take four to five dried hibiscus flowers—easily found at local markets, supermarkets, or online shops. Steep them in 500 ml of boiling water for 10 minutes, keeping the lid on to preserve the active compounds. Let it cool naturally to room temperature. Add a small pinch of sea salt, and half a teaspoon of raw honey if you prefer a touch of sweetness. Drink one to two glasses a day.",
+            vi: "<strong>Cách pha tối ưu</strong>, lấy bốn năm bông atiso đỏ khô mua ở chợ, siêu thị hoặc shop online rất dễ tìm. Hãm với 500 ml nước sôi trong 10 phút. Đậy nắp để giữ tinh chất. Để nguội tự nhiên đến nhiệt độ phòng. Thêm một nhúm nhỏ muối biển. Thêm nửa muỗng cà phê mật ong nguyên chất nếu muốn ngọt hơn. Uống một hai ly mỗi ngày."
+          },
+          {
+            type: "paragraph",
+            en: "Look at the color: a deep wine red is a sign of high active concentration—that’s what you want. If it looks pale pink, add more flowers and steep longer. I often tell my patients: the deeper the color, the stronger the signal to your blood vessels. As for cost, a bag of dried hibiscus flowers lasts a whole month and doesn't cost much. This is one of the best natural interventions for circulation I know, and also one of the most affordable.",
+            vi: "Nhìn vào màu nước đỏ đậm như rượu vang, đó là dấu hiệu nồng độ hoạt chất cao, tốt. Màu nhạt như nước hồng cần thêm hoa, ngâm thêm thời gian. Tôi hay nói với bệnh nhân của mình, màu càng đậm, tín hiệu mạch máu càng mạnh. Và giá thành, một túi hoa atiso đỏ khô dùng được cả tháng, không quá mắc. Đây là một trong những can thiệp tự nhiên tốt nhất cho tuần hoàn mà tôi biết và cũng là một trong những thứ ít tốn kém nhất."
+          }
+        ]
+      },
+      {
+        id: "section-7",
+        badge: "07",
+        tagEn: "Secret #2",
+        tagVi: "Bí quyết #2",
+        titleEn: "Secret #2: Warm Water with Lemon and Ginger in the Morning",
+        titleVi: "Bí quyết số 2: Nước ấm với chanh và gừng vào buổi sáng",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "This secret ranks number two on the list. Yet in terms of its impact on morning cardiovascular health, it may be the single most important thing you hear today.",
+            vi: "Đây là bí quyết xét thứ hai. Nhưng xét về sức ảnh hưởng đến sức khỏe tim mạch vào buổi sáng, đây có thể là điều quan trọng nhất quý vị nghe được hôm nay."
+          },
+          {
+            type: "subheading",
+            en: "The Morning Danger Window",
+            vi: "Cửa sổ nguy hiểm buổi sáng"
+          },
+          {
+            type: "paragraph",
+            en: "First, I need you to understand something medicine calls the <strong>morning danger window</strong>. During the first 60 to 90 minutes after waking up, three things occur simultaneously in your body.",
+            vi: "Trước tiên, tôi cần quý vị hiểu một điều mà y học gọi là <strong>cửa sổ nguy hiểm buổi sáng</strong>. Trong 60 đến 90 phút đầu sau khi thức dậy, ba thứ xảy ra đồng thời trong cơ thể."
+          },
+          {
+            type: "bullet",
+            en: "<strong>First</strong>, cortisol—known as the stress hormone—surges to its highest level of the day. Physiologically, this is normal, but cortisol constricts blood vessels and raises blood pressure. For people over 50, whose vessels are already less flexible, this cortisol-driven constriction is stronger and lasts longer than in younger adults.",
+            vi: "<strong>Thứ nhất</strong>, cortisol, hormone được gọi là hormone căng thẳng, tăng vọt lên mức cao nhất trong ngày. Đây là chuyện bình thường về mặt sinh lý, nhưng cortisol làm co mạch máu, làm tăng huyết áp và với người trên 50, khi mạch máu đã kém linh hoạt, sự co mạch do cortisol xảy ra mạnh hơn và kéo dài hơn so với người trẻ."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Second</strong>, your blood is at its thickest point of the day. After seven to eight hours of sleep without drinking anything, your plasma becomes concentrated and blood viscosity rises. Blood flows more slowly—and reaches tiny capillaries in your hands, feet, and brain even more slowly.",
+            vi: "<strong>Thứ hai</strong>, máu đặc nhất trong ngày. Sau 7-8 tiếng ngủ, không uống gì, huyết tương cô đặc lại, độ nhớt của máu tăng lên. Máu chảy chậm hơn đến các mao mạch nhỏ ở bàn tay, bàn chân, não bộ càng chậm hơn nữa."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Third</strong>—and this is something few people realize—platelets, the cells responsible for clotting blood when you’re injured, are at their stickiest in the early morning. The likelihood of blood clots forming spikes.",
+            vi: "<strong>Thứ ba</strong>, và đây là điều nhiều người không biết, tiểu cầu, những tế bào có vai trò đông máu khi bị thương, có xu hướng kết dính vào nhau nhiều nhất vào buổi sáng sớm. Khả năng hình thành cục máu đông tăng cao."
+          },
+          {
+            type: "paragraph",
+            en: "That is the medical reason why the vast majority of strokes, heart attacks, and deep vein thrombosis cases occur between 6:00 and 10:00 AM. It isn't random, and it isn't coincidence—it is the physiology of the aging body. And you know what’s concerning? In people over 50, all three of these risk factors hit harder and last longer than they do in a 30-year-old.",
+            vi: "Đó là lý do y khoa giải thích tại sao phần lớn ca đột quỵ, nhồi máu cơ tim và huyết khối tĩnh mạch sâu xảy ra trong khoảng từ 6:00 đến 10:00 sáng. Không phải ngẫu nhiên, không phải trùng hợp, nó là sinh lý học của cơ thể người cao tuổi. Và quý vị biết điều đáng lo không? Với người trên 50, cả ba yếu tố nguy cơ này đều xảy ra mạnh hơn, kéo dài hơn so với người 30 tuổi."
+          },
+          {
+            type: "subheading",
+            en: "The Threefold Effect of Warm Water, Lemon, and Ginger",
+            vi: "Tác động ba mặt của nước ấm, chanh và gừng"
+          },
+          {
+            type: "paragraph",
+            en: "Here is the good news: the very first thing you put into your body after waking up can directly intervene in all three of these risk factors. Warm water with lemon and ginger, consumed within 10 minutes of waking, addresses all three fronts.",
+            vi: "Nhưng đây là tin tốt. Điều đầu tiên quý vị đưa vào cơ thể sau khi thức dậy có thể can thiệp trực tiếp vào cả ba yếu tố nguy cơ này. Nước ấm với chanh và gừng uống trong vòng 10 phút sau khi thức dậy giải quyết cả ba mặt."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Warm water</strong> immediately begins replenishing plasma volume, gently thinning your blood before cortisol reaches its peak—not after cortisol has already surged, but before.",
+            vi: "<strong>Nước ấm</strong> ngay lập tức bắt đầu bù đắp huyết tương, làm loãng máu nhẹ trước khi cortisol lên đỉnh. Không phải sau khi cortisol đã tăng mà trước."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Fresh lemon or lime</strong> supplies vitamin C. Many people think vitamin C is only for boosting immunity, but few know that vitamin C is a direct cofactor in nitric oxide synthesis. Without enough vitamin C, your body produces nitric oxide less efficiently even when all other building blocks are present. In addition, citric acid in citrus aids iron absorption, which is vital for healthy red blood cells and oxygen transport.",
+            vi: "<strong>Chanh tươi</strong> cung cấp vitamin Nhiều người nghĩ vitamin C chỉ để tăng miễn dịch nhưng ít người biết rằng vitamin C là đồng co-factor trực tiếp trong quá trình tổng hợp nitric oxide. Thiếu vitamin C cơ thể sản xuất nitric oxide kém hiệu quả hơn dù nguyên liệu khác có đủ. Ngoài ra axit citric trong chanh hỗ trợ hấp thu sắt quan trọng cho sức khỏe hồng cầu và khả năng vận chuyển oxy."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Fresh ginger</strong>—or ginger powder if you don't have fresh ginger on hand—contains gingerol and shogaol. These two compounds have antiplatelet effects, meaning they reduce the tendency of platelets to clump together and form blood clots right during that morning danger window.",
+            vi: "<strong>Gừng tươi</strong> hoặc gừng bột nếu không có gừng tươi chứa gingerol và shogaol. Hai hợp chất này có tác dụng chống kết tập tiểu cầu, tức là làm giảm xu hướng tiểu cầu kết dính vào nhau và tạo cục máu đông trong đúng cái cửa sổ nguy hiểm buổi sáng."
+          },
+          {
+            type: "paragraph",
+            en: "A study published in <em>Thrombosis Research</em> found that ginger significantly reduces platelet aggregation in healthy adults.⁵ Its effect is similar to low-dose aspirin, without the side effect of stomach ulcers—and this effect kicks in within 90 minutes of consumption, squarely covering the most dangerous window of the day.",
+            vi: "Một nghiên cứu đăng trên tạp chí <em>Thrombosis Research</em> cho thấy gừng làm giảm đáng kể sự kết tập tiểu cầu ở người khỏe mạnh.⁵ Tác dụng tương tự aspirin liều thấp nhưng không có tác dụng phụ gây loét dạ dày. Và hiệu quả này xảy ra trong vòng 90 phút sau khi uống đúng vào cửa sổ nguy hiểm nhất trong ngày."
+          },
+          {
+            type: "subheading",
+            en: "Specific Protocol",
+            vi: "Giao thức cụ thể"
+          },
+          {
+            type: "paragraph",
+            en: "<strong>Specific protocol:</strong> Right after waking up—before coffee, before breakfast, before anything else—prepare 250 ml of warm water. Not scalding hot and not cold; around 40 to 45°C, comfortably warm to drink. Squeeze in the juice of half a fresh lime or lemon (either works). Add half a teaspoon of finely grated fresh ginger—or dried ginger powder if fresh isn't available, which is nearly as effective. Sip it slowly over 5 minutes; don't gulp it down all at once.",
+            vi: "<strong>Giao thức cụ thể</strong> ngay sau khi thức dậy, trước cà phê, trước ăn sáng, trước bất cứ thứ gì khác. 250 ml nước ấm không nóng bỏng, không lạnh, khoảng 40-45 độ C, cảm giác ấm dễ chịu khi uống là được. Vắt nửa quả chanh tươi vào, chanh ta hay chanh vàng đều được. Thêm nửa muỗng cà phê gừng tươi đã mài nhỏ hoặc gừng bột khô nếu không có gừng tươi cũng hiệu quả gần tương đương. Uống từ từ trong 5 phút, không uống ực một cái cho xong."
+          },
+          {
+            type: "paragraph",
+            en: "This is not a social media detox trend. This is not an unproven folk remedy. These are clinically backed compounds acting directly on the most dangerous morning mechanisms after age 50.",
+            vi: "Đây không phải trào lưu detox mạng xã hội. Đây không phải bài thuốc dân gian chưa được kiểm chứng. Đây là những hợp chất có bằng chứng lâm sàng, tác động lên đúng những cơ chế nguy hiểm nhất của buổi sáng sau 50 tuổi."
+          },
+          {
+            type: "paragraph",
+            en: "Do you have loved ones—parents, aunts, uncles, older siblings—who start their morning with a glass of ice water or strong black coffee? Please share this video with them. One small morning change can matter far more than you might think.",
+            vi: "Quý vị có người thân, ba mẹ, cô chú, anh chị đang bắt đầu ngày mới bằng ly nước đá lạnh hoặc cà phê đặc không? Hãy chia sẻ video này với họ. Một thay đổi nhỏ vào buổi sáng có thể có ý nghĩa lớn hơn quý vị nghĩ rất nhiều."
+          }
+        ]
+      },
+      {
+        id: "section-8",
+        badge: "08",
+        tagEn: "Secret #1",
+        tagVi: "Bí quyết #1",
+        titleEn: "Secret #1: Beetroot Powder Water Combined with Slow Nasal Breathing",
+        titleVi: "Bí quyết số 1: Nước bột củ dền kết hợp hít thở chậm qua mũi",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "This is the most powerful secret on the list, the least widely known, and the one that strikes directly at the root cause of poor circulation after age 50: nitric oxide deficiency.",
+            vi: "Đây là bí quyết mạnh nhất trên danh sách, ít được biết đến nhất và là thứ trực tiếp tấn công vào nguyên nhân gốc rễ của tuần hoàn kém sau 50 tuổi, sự thiếu hụt nitric oxide."
+          },
+          {
+            type: "subheading",
+            en: "The Synergistic Mechanism of Two Nitric Oxide Sources",
+            vi: "Cơ chế cộng hưởng từ hai nguồn nitric oxide"
+          },
+          {
+            type: "paragraph",
+            en: "Let me explain the mechanism, because this is what truly impressed me when I read the recent research.",
+            vi: "Để tôi giải thích cơ chế, vì đây là điều làm tôi thực sự thấy ấn tượng khi đọc các nghiên cứu gần đây."
+          },
+          {
+            type: "paragraph",
+            en: "Our bodies have an alternate pathway for producing nitric oxide from food. It starts with dietary nitrates, which are abundant in red beetroot, amaranth greens, spinach, and leafy greens. Dietary nitrates are converted by beneficial bacteria in your mouth into nitrites, which are then further converted in your stomach and bloodstream into nitric oxide. This is a natural pathway that does not rely on the endothelial enzymes that decline with age—which is precisely why scientists have taken such a strong interest in it in recent years.",
+            vi: "Cơ thể chúng ta có một con đường tạo ra nitric oxide từ thức ăn. Con đường đó bắt đầu bằng nitrate thực phẩm, có nhiều trong củ dền đỏ, rau dền, rau bina, cải xanh. Nitrate từ thức ăn chuyển thành vi khuẩn lành trong miệng chuyển hóa thành nitrite, chuyển thành dạ dày và máu tiếp tục chuyển thành nitric oxide. Đây là con đường tự nhiên, không phụ thuộc vào enzyme nội mạc đã bị suy giảm theo tuổi tác. Và đây chính là lý do các nhà khoa học quan tâm rất nhiều đến nó trong những năm gần đây."
+          },
+          {
+            type: "paragraph",
+            en: "What’s fascinating—and rarely talked about—is that this conversion process is dramatically enhanced when combined with slow nasal breathing. Why? Because your paranasal sinuses, the hollow cavities inside the skull surrounding your nose, produce nitric oxide on their own. When you breathe slowly through your nose, nitric oxide from the sinuses is carried directly into your airways, into your lungs, and from there into your bloodstream.",
+            vi: "Nhưng điều thú vị và ít ai biết là quá trình chuyển hóa này được tăng cường đáng kể khi kết hợp với hít thở chậm qua mũi. Vì sao? Vì các xoang mũi, những khoang rỗng bên trong xương hộp sọ xung quanh mũi, tự chúng sản xuất nitric oxide. Khi quý vị hít thở chậm qua mũi, nitric oxide từ xoang được dẫn thẳng vào đường hô hấp, vào phổi và từ đó vào máu."
+          },
+          {
+            type: "paragraph",
+            en: "These two sources of nitric oxide—one from food, one from nasal breathing—don't merely add together; they work synergistically. Their combined effect on blood vessels is significantly greater than either factor alone. And here is the jaw-dropping number: independent research on slow nasal breathing shows that nitric oxide output from the nasal sinuses increases up to 15-fold compared to normal mouth breathing—15 times higher,⁶ simply from changing the way you breathe.",
+            vi: "Hai nguồn nitric oxide, một từ thức ăn, một từ hơi thở mũi, không chỉ cộng lại mà cộng hưởng với nhau. Tác động lên mạch máu lớn hơn đáng kể so với từng yếu tố riêng lẻ. Và đây là con số gây sốc. Nghiên cứu độc lập về hít thở mũi chậm cho thấy lượng nitric oxide từ xoang mũi tăng lên đến 15 lần so với thở miệng thông thường, 15 lần.⁶ Chỉ từ việc thay đổi cách thở."
+          },
+          {
+            type: "subheading",
+            en: "Step-by-Step Protocol",
+            vi: "Giao thức cụ thể thực hiện theo từng bước"
+          },
+          {
+            type: "step",
+            stepNum: "1",
+            en: "<strong>Step one:</strong> Stir one teaspoon of beetroot powder—widely available at nutrition stores or online at an affordable price—into a glass of room-temperature water. Add a pinch of sea salt, stir until dissolved, and sip it slowly over 5 minutes.",
+            vi: "<strong>Bước một</strong>, pha một muỗng cà phê bột củ dền mua ở cửa hàng thực phẩm dinh dưỡng hoặc trên mạng, giá không cao, vào một ly nước ở nhiệt độ phòng. Thêm một nhúm muối biển, khuấy đều cho tan, uống từ từ trong 5 phút."
+          },
+          {
+            type: "step",
+            stepNum: "2",
+            en: "<strong>Step two:</strong> Immediately after finishing the glass, perform five breathing cycles as follows: inhale slowly through your nose for a count of four, gently hold your breath for a count of two, and exhale slowly through your nose for a count of six. Five cycles take about 2 minutes. No meditation required, no special posture needed—sitting in a chair, on your bed, or on the sofa works just fine.",
+            vi: "<strong>Bước hai</strong>, ngay sau khi uống xong thực hiện năm chu kỳ hít thở như sau. Hít vào chậm bằng mũi, đếm đến bốn, giữ hơi nhẹ, đếm đến hai. Thở ra chậm bằng mũi, đếm đến sáu. Năm chu kỳ như vậy mất khoảng 2 phút. Không cần ngồi thiền, không cần tư thế đặc biệt, ngồi trên ghế, trên giường hay trên sofa đều được."
+          },
+          {
+            type: "paragraph",
+            en: "A study published in <em>Hypertension</em>—one of the most prestigious cardiology journals in the world—demonstrated that nitrates from beetroot juice lowered blood pressure and measurably improved peripheral blood flow within 2.5 hours in older adults.⁷ And when paired with slow nasal breathing, the two nitric oxide pathways reinforce each other so effectively that vessel dilation to your hands, feet, and brain can be felt within 30 minutes.",
+            vi: "Một nghiên cứu đăng trên tạp chí <em>Hypertension</em>, một trong những tạp chí tim mạch uy tín nhất thế giới, cho thấy nitrat từ nước ép củ dền làm giảm huyết áp và cải thiện lưu lượng máu ngoại vi đo được trong vòng 2,5 giờ ở người cao tuổi.⁷ Và khi kết hợp với hít thở mũi chậm, hai con đường nitric oxide cộng hưởng hiệu quả mở rộng mạch máu đến tai, chân và não bộ là điều có thể cảm nhận được trong vòng 30 phút."
+          },
+          {
+            type: "paragraph",
+            en: "In Vietnam, red beetroot isn't unfamiliar—many people know it from juices or salads. Yet very few realize it is one of the strongest natural nitrate sources studied by modern medicine specifically for improving circulation.",
+            vi: "Ở Việt Nam, củ dền đỏ không xa lạ, nhiều người biết đến nó qua nước ép hoặc các món salad. Nhưng rất ít người biết nó là một trong những nguồn nitrat tự nhiên mạnh nhất được y học hiện đại nghiên cứu đặc biệt cho mục đích cải thiện tuần hoàn."
+          },
+          {
+            type: "paragraph",
+            en: "<strong>Best time to take it:</strong> 30 minutes before walking or light exercise, or in the afternoon around 2 to 3 PM, when circulation typically dips to its lowest point of the day and fatigue hits hardest. One small pouch of beetroot powder lasts a whole month. The breathing exercise takes 2 minutes. Yet the signal it sends to your blood vessels is something money can't buy in a pill.",
+            vi: "<strong>Thời điểm tốt nhất để dùng</strong> 30 phút trước khi đi bộ hoặc tập thể dục nhẹ hoặc buổi chiều khoảng 2 3 giờ khi tuần hoàn thường xuống thấp nhất trong ngày và nhiều người cảm thấy mệt mỏi nhất. Một túi bột củ dền nhỏ dùng được cả tháng. Bài hít thở mất 2 phút. Nhưng tín hiệu nó gửi đến mạch máu là thứ thuốc men không thể mua được."
+          }
+        ]
+      },
+      {
+        id: "section-9",
+        badge: "09",
+        tagEn: "Outcome",
+        tagVi: "Kết quả",
+        titleEn: "Ms. Lan’s Results After 6 Weeks",
+        titleVi: "Kết quả sau 6 tuần của cô Lan",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "I promised I would tell you what happened with Ms. Lan.",
+            vi: "Tôi đã hứa sẽ kể cho quý vị nghe điều gì xảy ra với cô Lan."
+          },
+          {
+            type: "paragraph",
+            en: "Six weeks after I guided her through the first two changes—adding minerals to her daily water and drinking warm lemon-ginger water in the morning—she came back for a follow-up. She had also added hibiscus water three days a week on her own, not because I asked her to, but because she got curious after reading more about it. She didn't change a single medication, didn't alter her diet, didn't add any new workouts, and didn't change her sleep schedule.",
+            vi: "6 tuần sau khi tôi hướng dẫn cô hai thay đổi đầu tiên, bổ sung khoáng chất vào nước mỗi ngày và nước ấm chanh gừng buổi sáng, cô quay lại tái khám. Cô cũng tự thêm vào nước atiso đỏ 3 ngày một tuần, không phải vì tôi yêu cầu mà vì cô tò mò muốn thử sau khi tìm hiểu thêm. Cô không thay đổi bất cứ loại thuốc nào, không thay đổi chế độ ăn, không thêm bài tập mới, không thay đổi giờ ngủ."
+          },
+          {
+            type: "paragraph",
+            en: "She sat down across from me and said, <em>\"Doctor, my cold hands and feet are gone. Not reduced—gone. The afternoon exhaustion is gone, too. I’ve completely dropped my habit of lying down after lunch because my body doesn't need it anymore.\"</em>",
+            vi: "Cô ngồi xuống trước mặt tôi và nói, <em>\"Bác ơi, tay chân lạnh của tôi biến mất rồi. Không phải giảm bớt, biến mất. Mệt mỏi chiều không còn nữa. Cô đã bỏ hẳn thói quen nằm nghỉ sau cơm trưa vì cơ thể không cần nữa.\"</em>"
+          },
+          {
+            type: "paragraph",
+            en: "And then she said something I’ll never forget: <em>\"Yesterday I read a book for four hours straight—something I haven't been able to do in years.\"</em>",
+            vi: "Và câu nói làm tôi nhớ mãi, <em>\"Hôm qua tôi đọc sách 4 tiếng liên tục, chuyện đó tôi không làm được mấy năm nay rồi.\"</em>"
+          },
+          {
+            type: "paragraph",
+            en: "Then she asked me a question I didn't have a satisfying answer for: <em>\"Why didn't anyone tell me this sooner?\"</em>",
+            vi: "Rồi cô hỏi tôi một câu mà tôi không có câu trả lời thỏa đáng, <em>\"Tại sao không ai nói điều này với tôi sớm hơn?\"</em>"
+          },
+          {
+            type: "paragraph",
+            en: "Why didn't anyone tell her? Not because doctors don't know, but because in a 15-minute visit, nobody has time to sit down and explain the difference between drinking enough water and drinking water the right way for each person, each age group, and each physiological state. That is the gap I am trying to bridge with these videos.",
+            vi: "Tại sao không ai nói? Không phải vì bác sĩ không biết mà vì trong 15 phút khám bệnh không ai có thời gian ngồi giải thích sự khác biệt giữa uống đủ nước và uống đúng nước cho từng người, từng độ tuổi, từng tình trạng sinh lý. Đó là khoảng trống mà tôi đang cố lấp bằng những video này."
+          }
+        ]
+      },
+      {
+        id: "section-10",
+        badge: "10",
+        tagEn: "Recap",
+        tagVi: "Tổng kết",
+        titleEn: "Summary of the 5 Secrets (From Lowest to Highest Impact)",
+        titleVi: "Tổng kết 5 bí quyết (từ thấp đến cao)",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "Let me recap the entire list for you, from lowest to highest impact.",
+            vi: "Để tôi tóm lại toàn bộ cho quý vị từ thấp đến cao về mức độ tác động."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Secret #5:</strong> Drink water at room temperature, and have one glass 15 minutes before starting any physical activity—free, and you can start today.",
+            vi: "<strong>Bí quyết số 5</strong>, uống nước ở nhiệt độ phòng và uống một ly trước 15 phút khi bắt đầu bất kỳ vận động nào, miễn phí, bắt đầu ngay hôm nay."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Secret #4:</strong> Add a pinch of unrefined sea salt to each liter of water—or a slice of lime/lemon, or diluted fresh coconut water—to give back the minerals your blood vessels need to work properly.",
+            vi: "<strong>Bí quyết số 4</strong>, thêm một nhúm muối biển vào mỗi lít nước hoặc một lát chanh hoặc pha nước dừa tươi, trả lại khoáng chất cho mạch máu hoạt động đúng."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Secret #3:</strong> Drink hibiscus water cooled to room temperature, 1 to 2 glasses a day, to naturally stimulate nitric oxide—a deep red color is a good sign.",
+            vi: "<strong>Bí quyết số 3</strong>, nước hoa atiso đỏ để nguội đến nhiệt độ phòng, 1-2 ly mỗi ngày, kích thích nitric oxide tự nhiên, màu đỏ đậm là dấu hiệu tốt."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Secret #2:</strong> Drink warm water with lemon and ginger within the first 10 minutes after waking up to protect yourself during the most dangerous window of the day—before cortisol peaks, when blood is thickest, and when platelets are stickiest.",
+            vi: "<strong>Bí quyết số 2</strong>, nước ấm chanh gừng trong 10 phút đầu sau khi thức dậy, bảo vệ cửa sổ nguy hiểm nhất trong ngày trước khi cortisol lên đỉnh, khi máu đang đặc nhất, khi tiểu cầu dễ kết dính nhất."
+          },
+          {
+            type: "bullet",
+            en: "<strong>Secret #1:</strong> Combine beetroot powder water with slow nasal breathing—two synergistic sources of nitric oxide, the most powerful and least widely known secret of all.",
+            vi: "<strong>Bí quyết số 1</strong>, nước bột củ dền kết hợp hít thở chậm qua mũi, hai nguồn nitric oxide cộng hưởng mạnh nhất, ít người biết nhất."
+          },
+          {
+            type: "paragraph",
+            en: "You don't need to do all five at once, and you don't need to overhaul your entire routine tomorrow. Pick one—the one that feels easiest for you—do it consistently for 2 to 3 weeks, and then add the next. One habit sustained every day is worth a hundred times more than five habits tried once and abandoned.",
+            vi: "Quý vị không cần làm tất cả năm cùng một lúc, không cần thay đổi hoàn toàn từ ngày mai, chọn một thứ, thứ cảm thấy dễ nhất với quý vị, làm đều đặn trong 2-3 tuần rồi thêm thứ tiếp theo. Một thay đổi được duy trì mỗi ngày có giá trị gấp trăm lần năm thay đổi thử một lần rồi bỏ."
+          },
+          {
+            type: "paragraph",
+            en: "If you are drinking plenty of water every day yet still dealing with cold hands and feet, afternoon fatigue, forgetfulness, and brain fog, don't write it off as \"just getting old, it’s normal.\" Your body is sending a signal. And that signal can be addressed without expensive medications or medical procedures—simply by changing the way you drink water every day.",
+            vi: "Nếu quý vị đang uống đủ nước mỗi ngày mà vẫn bị lạnh tay chân, vẫn mệt mỏi chiều, vẫn hay quên, vẫn thấy đầu óc không tỉnh táo, đừng kết luận là mình già rồi, bình thường thôi. Cơ thể đang phát ra tín hiệu. Tín hiệu đó có thể được không cần thuốc đắt tiền, không cần thủ tục y tế, chỉ cần thay đổi cách quý vị uống nước mỗi ngày."
+          }
+        ]
+      },
+      {
+        id: "section-11",
+        badge: "11",
+        tagEn: "Closing",
+        tagVi: "Lời kết",
+        titleEn: "Closing & Additional Information",
+        titleVi: "Lời kết & Thông tin thêm",
+        blocks: [
+          {
+            type: "paragraph",
+            en: "If you found this video helpful, please subscribe to the channel so you don't miss future updates. And if you have parents, aunts, uncles, or siblings who drink plenty of water yet still complain of cold feet, sluggishness, or forgetfulness, share this video with them. The right information reaching the right person at the right time can change a life. Take care of your circulation—because it is what delivers life to every cell in your body, every second, every minute, every day.",
+            vi: "Nếu quý vị thấy video này có ích, nhấn đăng ký kênh để không bỏ lỡ những thông tin tiếp theo. Và nếu quý vị có ba mẹ, cô chú, anh chị đang uống nước đủ mà vẫn than phiền lạnh chân, nặng người, hay quên, hãy chia sẻ video này đến với họ. Thông tin đúng đến tay đúng người, đúng thời điểm, đó là điều thay đổi cuộc sống. Hãy chăm sóc tuần hoàn của quý vị, vì đó là thứ đang mang sự sống đến từng tế bào trong cơ thể mỗi giây, mỗi phút, mỗi ngày."
+          },
+          {
+            type: "paragraph",
+            en: "Before we wrap up, if you want to learn more about spotting health warning signs after age 50, I’ve put together a reference guide titled <em>Living Well After 50: Recognizing Danger Signs Early</em>.⁸ The link is in the description below, or you can scan the QR code on the screen whenever you need it.",
+            vi: "Trước khi kết thúc, nếu quý vị muốn tìm hiểu sâu hơn về cách nhận biết những dấu hiệu cảnh báo sức khỏe sau 50 tuổi, tôi có soạn một tài liệu tham khảo tên là <em>sống khỏe sau tuổi 50, nhận biết sớm dấu hiệu nguy hiểm</em>.⁸ Link đặt ở phần mô tả bên dưới hoặc quét QR code trên màn hình. Quý vị tham khảo khi cần."
+          },
+          {
+            type: "subheading",
+            en: "Medical Disclaimer",
+            vi: "Lưu ý y khoa"
+          },
+          {
+            type: "paragraph",
+            en: "Everything shared in this video is for health education purposes, based on scientific research published in international medical journals. It is not personalized medical advice and does not replace an in-person consultation with a physician. In particular, if you are being treated for high blood pressure, kidney disease, heart failure, or any condition requiring strict fluid or electrolyte management, please consult your treating doctor before changing your hydration habits. The information in this video is a starting point for a conversation with your doctor—not a substitute for one.",
+            vi: "Tất cả những gì tôi chia sẻ trong video này là thông tin giáo dục sức khỏe, dựa trên các nghiên cứu khoa học đã được công bố trên tạp chí y khoa quốc tế. Đây không phải lời khuyên y tế cá nhân và không thay thế cho việc thăm khám bác sĩ trực tiếp. Đặc biệt, nếu quý vị đang điều trị huyết áp cao, bệnh thận, suy tim hoặc bất kỳ bệnh lý nào yêu cầu kiểm soát lượng nước và điện giải, hãy trao đổi với bác sĩ điều trị của quý vị trước khi thay đổi thói quen uống nước. Những thông tin trong video này là điểm khởi đầu cho cuộc trò chuyện với bác sĩ của quý vị, không phải sự thay thế cho cuộc trò chuyện đó."
+          }
+        ]
+      },
+      {
+        id: "section-12",
+        badge: "12",
+        tagEn: "References",
+        tagVi: "Trích dẫn",
+        titleEn: "References & Citations",
+        titleVi: "Tài liệu tham khảo & Nguồn trích dẫn (References & Citations)",
+        blocks: [
+          {
+            type: "subheading",
+            en: "Studies and medical journals referenced in this video:",
+            vi: "Các nghiên cứu và tạp chí y khoa được nhắc đến trong bài:"
+          },
+          {
+            type: "step",
+            stepNum: "1",
+            en: "Research on pre-exercise hydration in older adults (drinking 250 ml of room-temperature water 15 minutes beforehand helps improve peripheral blood flow).",
+            vi: "Nghiên cứu về bổ sung nước (hydration) ở người cao tuổi trước khi vận động (uống 250 ml nước ở nhiệt độ phòng trước 15 phút giúp cải thiện lưu lượng máu ngoại vi)."
+          },
+          {
+            type: "step",
+            stepNum: "2",
+            en: "<em>Journal of Applied Physiology</em> — A two-week trial showing that electrolyte-supplemented water improved vascular conductance and circulation in older adults compared to plain water.",
+            vi: "<em>Journal of Applied Physiology</em> — Nghiên cứu thử nghiệm hai tuần cho thấy nước có bổ sung điện giải cải thiện khả năng dẫn truyền mạch máu và tuần hoàn ở người cao tuổi so với nước trắng thông thường."
+          },
+          {
+            type: "step",
+            stepNum: "3",
+            en: "<em>Journal of Nutrition</em> — A controlled clinical trial showing that drinking 3 cups of hibiscus (<em>Hibiscus</em>) tea daily for 8 weeks reduced systolic blood pressure by an average of 7 points in adults with mild hypertension via endothelial nitric oxide stimulation.",
+            vi: "<em>Journal of Nutrition</em> — Thử nghiệm lâm sàng có đối chứng cho thấy uống 3 ly trà hoa atiso đỏ (<em>Hibiscus</em>) mỗi ngày trong 8 tuần làm giảm huyết áp tâm thu trung bình 7 điểm ở người có huyết áp cao nhẹ thông qua cơ chế kích thích nitric oxide nội mạc."
+          },
+          {
+            type: "step",
+            stepNum: "4",
+            en: "A separate study documenting acute improvements in blood flow within 30 minutes after consuming hibiscus tea.",
+            vi: "Nghiên cứu riêng biệt ghi nhận cải thiện lưu lượng máu cấp tính trong vòng 30 phút sau khi uống trà hoa atiso đỏ."
+          },
+          {
+            type: "step",
+            stepNum: "5",
+            en: "<em>Thrombosis Research</em> — A study showing that ginger significantly reduces platelet aggregation in healthy adults within 90 minutes of consumption, with effects comparable to low-dose aspirin without causing gastric ulcers.",
+            vi: "<em>Thrombosis Research</em> — Nghiên cứu cho thấy gừng làm giảm đáng kể sự kết tập tiểu cầu ở người khỏe mạnh trong vòng 90 phút sau khi uống, với tác dụng tương tự aspirin liều thấp nhưng không gây loét dạ dày."
+          },
+          {
+            type: "step",
+            stepNum: "6",
+            en: "Independent research on slow nasal breathing showing that nitric oxide output from the paranasal sinuses increases up to 15-fold compared to normal mouth breathing.",
+            vi: "Nghiên cứu độc lập về hít thở mũi chậm cho thấy lượng nitric oxide từ xoang mũi tăng lên đến 15 lần so với thở miệng thông thường."
+          },
+          {
+            type: "step",
+            stepNum: "7",
+            en: "<em>Hypertension</em> — A study showing that dietary nitrates from beetroot juice lower blood pressure and measurably improve peripheral blood flow within 2.5 hours in older adults.",
+            vi: "<em>Hypertension</em> — Nghiên cứu cho thấy nitrat từ nước ép củ dền làm giảm huyết áp và cải thiện lưu lượng máu ngoại vi đo được trong vòng 2,5 giờ ở người cao tuổi."
+          },
+          {
+            type: "step",
+            stepNum: "8",
+            en: "<strong>Resource recommended by the speaker:</strong> Dr. Nguyen Minh Tam — <em>Living Well After 50: Recognizing Danger Signs Early</em> (patient reference guide).",
+            vi: "<strong>Tài liệu được diễn giả giới thiệu:</strong> Bác sĩ Nguyễn Minh Tâm — <em>Sống Khỏe Sau Tuổi 50: Nhận biết sớm dấu hiệu nguy hiểm</em> (tài liệu tham khảo cho bệnh nhân)."
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. INTERACTIVE LEARNER GLOSSARY (32 B2/C1 TERMS)
+    // =========================================================================
+    const GLOSSARY_TERMS = [
+      {
+        term: "candid",
+        pos: "adjective",
+        category: "Academic & General",
+        definition: "Truthful, direct, and straightforward, especially when discussing a sensitive or uncomfortable reality.",
+        plainEnglish: "In other words, speaking honestly and openly without hiding the truth.",
+        example: "Today, I need to be completely candid with you about something most doctors—myself included—never have enough time to explain during a 15-minute appointment.",
+        vietnamese: "thẳng thắn, chân thật, không giấu giếm"
+      },
+      {
+        term: "cardiology",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "The branch of medicine specializing in the diagnosis and treatment of disorders of the heart and circulatory system.",
+        plainEnglish: "In other words, the medical field that focuses on heart health and heart diseases.",
+        example: "For the past 10 years, I have worked with older adults in the field of cardiology and vascular health.",
+        vietnamese: "chuyên khoa tim mạch"
+      },
+      {
+        term: "vascular",
+        pos: "adjective",
+        category: "Medical & Physiology",
+        definition: "Relating to, affecting, or consisting of the vessels (arteries, veins, and capillaries) that conduct blood through the body.",
+        plainEnglish: "In other words, connected to the body's blood vessels.",
+        example: "For the past 10 years, I have worked with older adults in the field of cardiology and vascular health.",
+        vietnamese: "thuộc về mạch máu"
+      },
+      {
+        term: "reputable",
+        pos: "adjective",
+        category: "Academic & General",
+        definition: "Having a widely recognized good reputation; considered trustworthy and authoritative by experts.",
+        plainEnglish: "In other words, respected and reliable because of high standards.",
+        example: "It has been researched and published in reputable international medical journals.",
+        vietnamese: "uy tín, đáng tin cậy"
+      },
+      {
+        term: "endothelium",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "A single-cell layer of biologically active tissue lining the interior surface of blood vessels and lymphatic vessels.",
+        plainEnglish: "In other words, the thin inner wall of your blood vessels that actively releases chemicals to control blood flow.",
+        example: "The inner lining of your blood vessels, called the endothelium, isn't just a passive pipe.",
+        vietnamese: "lớp nội mạc (mạch máu)"
+      },
+      {
+        term: "nitric oxide",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "A naturally produced signaling molecule in the body that relaxes vascular smooth muscle and widens blood vessels.",
+        plainEnglish: "In other words, a chemical messenger that tells your blood vessels to open up so blood flows more easily.",
+        example: "When nitric oxide is strong enough, your blood vessels dilate, blood flows effortlessly, and oxygen is delivered promptly and abundantly...",
+        vietnamese: "oxit nitric (chất truyền tín hiệu giúp giãn mạch máu)"
+      },
+      {
+        term: "dilate",
+        pos: "verb",
+        category: "Medical & Physiology",
+        definition: "To become wider, larger, or more open, especially referring to blood vessels or pupils.",
+        plainEnglish: "In other words, to expand or open up wider.",
+        example: "When nitric oxide is strong enough, your blood vessels dilate, blood flows effortlessly...",
+        vietnamese: "giãn nở, mở rộng (mạch máu)"
+      },
+      {
+        term: "compound",
+        pos: "verb",
+        category: "Academic & General",
+        definition: "To make a problem or negative situation worse by adding to or combining with existing factors.",
+        plainEnglish: "In other words, when multiple issues happen together and multiply each other's negative effects.",
+        example: "After age 50, however, three things happen at the exact same time—and they compound one another in a way few people ever explain to you.",
+        vietnamese: "cộng hưởng làm trầm trọng thêm, làm nặng nề hơn"
+      },
+      {
+        term: "capillaries",
+        pos: "noun (plural)",
+        category: "Medical & Physiology",
+        definition: "Microscopic, branching blood vessels that connect arterioles and venules, enabling oxygen and nutrient exchange with tissues.",
+        plainEnglish: "In other words, the tiniest blood vessels in your body that deliver oxygen straight to your cells.",
+        example: "Red blood cells gradually lose their flexibility, making it harder for them to squeeze through tiny capillaries as easily as before.",
+        vietnamese: "mao mạch (các mạch máu siêu nhỏ)"
+      },
+      {
+        term: "extremities",
+        pos: "noun (plural)",
+        category: "Medical & Physiology",
+        definition: "The farthest or outermost parts of the human body, specifically the hands and feet.",
+        plainEnglish: "In other words, the parts of your body farthest from your heart, like your fingers and toes.",
+        example: "Your heart has to work harder to push blood out to distant extremities like your feet, fingertips, and brain.",
+        vietnamese: "các đầu chi (bàn tay, bàn chân, đầu ngón tay chân)"
+      },
+      {
+        term: "plasma volume",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "The total amount of liquid plasma—the fluid component carrying blood cells, proteins, and electrolytes—circulating in the bloodstream.",
+        plainEnglish: "In other words, how much liquid water-based fluid makes up the volume of your blood.",
+        example: "Third—and this is the most dangerous part—your total plasma volume, which is the liquid portion of your blood, decreases.",
+        vietnamese: "thể tích huyết tương (phần dịch lỏng trong máu)"
+      },
+      {
+        term: "chronic dehydration",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "A persistent, long-term deficit in body water caused by consistently inadequate fluid intake or retention.",
+        plainEnglish: "In other words, being slightly short on water day after day over a long period of time.",
+        example: "It means many people over 50 are living in a state of mild chronic dehydration without ever feeling thirsty.",
+        vietnamese: "tình trạng thiếu nước mãn tính"
+      },
+      {
+        term: "replenish",
+        pos: "verb",
+        category: "Academic & General",
+        definition: "To restore a supply, stock, or physiological level back to its former full or healthy state.",
+        plainEnglish: "In other words, to refill or top up something that has been used up.",
+        example: "It replenishes fluid volume—partially addressing the third problem—but it does nothing for nitric oxide and does not effectively thin the blood.",
+        vietnamese: "bổ sung lại, bù đắp, làm đầy lại"
+      },
+      {
+        term: "dilute",
+        pos: "verb",
+        category: "Academic & General",
+        definition: "To reduce the concentration of a dissolved substance in a liquid by adding more water or solvent.",
+        plainEnglish: "In other words, to water something down so it becomes weaker or less concentrated.",
+        example: "...when you drink large amounts of plain water without accompanying minerals, it actually dilutes the sodium, potassium, and magnesium in your blood.",
+        vietnamese: "pha loãng, làm giảm nồng độ"
+      },
+      {
+        term: "constrict",
+        pos: "verb",
+        category: "Medical & Physiology",
+        definition: "To tighten, narrow, or draw together, reducing the diameter of a blood vessel or passage.",
+        plainEnglish: "In other words, to squeeze tighter and become narrower.",
+        example: "They are electrical switches that control whether your blood vessels constrict or relax.",
+        vietnamese: "co lại, thắt hẹp lại"
+      },
+      {
+        term: "conscientious",
+        pos: "adjective",
+        category: "Academic & General",
+        definition: "Wishing to do what is right thoroughly, carefully, and with consistent attention to detail.",
+        plainEnglish: "In other words, very careful, disciplined, and responsible about taking care of something.",
+        example: "She is a careful, organized woman who is very conscientious about her health.",
+        vietnamese: "có ý thức cao, cẩn trọng, tận tâm"
+      },
+      {
+        term: "echocardiogram",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "A non-invasive diagnostic test using ultrasound waves to produce moving images of the heart's chambers, valves, and pumping function.",
+        plainEnglish: "In other words, an ultrasound scan that lets doctors see how well your heart is pumping.",
+        example: "Her blood tests were normal, her blood pressure was normal, and her echocardiogram showed no issues.",
+        vietnamese: "siêu âm tim"
+      },
+      {
+        term: "vasoconstriction",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "The narrowing of the lumen of blood vessels due to contraction of the muscular walls, which decreases local blood flow.",
+        plainEnglish: "In other words, when your blood vessels tighten up and narrow, making it harder for blood to flow through.",
+        example: "Ice-cold water from the refrigerator or an ice pitcher triggers a mild vasoconstriction reflex in the digestive tract as soon as it hits your stomach.",
+        vietnamese: "sự co mạch (máu)"
+      },
+      {
+        term: "transient",
+        pos: "adjective",
+        category: "Academic & General",
+        definition: "Lasting for only a brief period of time; temporary and impermanent.",
+        plainEnglish: "In other words, short-lived—something that happens briefly and then passes.",
+        example: "Blood pulls away from that area, absorption slows down, and a transient constricting effect ripples further outward.",
+        vietnamese: "thoáng qua, tạm thời, ngắn ngủi"
+      },
+      {
+        term: "negligible",
+        pos: "adjective",
+        category: "Academic & General",
+        definition: "So small, minor, or unimportant as to be barely worth considering.",
+        plainEnglish: "In other words, too tiny to really matter or cause any noticeable effect.",
+        example: "For a 25-year-old, this is negligible—their blood vessels are elastic and bounce back quickly.",
+        vietnamese: "không đáng kể, không đáng bận tâm"
+      },
+      {
+        term: "peripheral blood flow",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "The circulation of blood to the outer regions of the body—such as limbs, skin, hands, and feet—outside the central core.",
+        plainEnglish: "In other words, how well blood travels out to your arms, legs, hands, and feet.",
+        example: "...drinking 250 ml of room-temperature water 15 minutes before starting a walk—even just walking around the house or climbing stairs—produces significantly better peripheral blood flow...",
+        vietnamese: "lưu lượng máu ngoại vi"
+      },
+      {
+        term: "electrolyte",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "A mineral (such as sodium, potassium, or magnesium) that carries an electric charge in body fluids and regulates nerve and muscle function.",
+        plainEnglish: "In other words, essential dissolved minerals that send tiny electrical signals to keep your muscles and blood vessels working.",
+        example: "A study published in the Journal of Applied Physiology found that electrolyte-enhanced water improved vascular conductance and circulation in older adults...",
+        vietnamese: "chất điện giải"
+      },
+      {
+        term: "unrefined",
+        pos: "adjective",
+        category: "Nutrition & Lifestyle",
+        definition: "In a natural or raw state that has not undergone industrial purification or chemical stripping of its trace components.",
+        plainEnglish: "In other words, minimally processed so it keeps its natural minerals intact.",
+        example: "...not refined table salt, which is stark white and stripped down to pure sodium chloride, but unrefined gray or pale pink sea salt.",
+        vietnamese: "thô, chưa qua tinh chế"
+      },
+      {
+        term: "anthocyanins",
+        pos: "noun (plural)",
+        category: "Nutrition & Lifestyle",
+        definition: "Water-soluble plant pigments belonging to the flavonoid group that give deep red, purple, or blue hues and offer antioxidant and vascular benefits.",
+        plainEnglish: "In other words, natural dark-red plant compounds that help protect and open up blood vessels.",
+        example: "The active compounds in hibiscus—particularly anthocyanins and organic acids, which you can think of as the deep red pigments in the flower—directly stimulate nitric oxide production...",
+        vietnamese: "sắc tố anthocyanin (hợp chất thực vật tạo màu đỏ đậm chống oxy hóa)"
+      },
+      {
+        term: "systolic blood pressure",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "The top number in a blood pressure reading, measuring the peak pressure in the arteries when the heart contracts and pumps blood.",
+        plainEnglish: "In other words, the higher number on a blood pressure monitor, showing how hard blood pushes against artery walls during a heartbeat.",
+        example: "...drinking three cups of hibiscus tea daily for eight weeks reduced systolic blood pressure by an average of seven points in people with mild hypertension.",
+        vietnamese: "huyết áp tâm thu (chỉ số huyết áp trên)"
+      },
+      {
+        term: "hypertension",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "A chronic medical condition characterized by persistently elevated arterial blood pressure.",
+        plainEnglish: "In other words, the clinical term for high blood pressure.",
+        example: "...reduced systolic blood pressure by an average of seven points in people with mild hypertension.",
+        vietnamese: "tăng huyết áp, bệnh cao huyết áp"
+      },
+      {
+        term: "blood viscosity",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "A measure of the thickness and stickiness of blood, determining its internal resistance to flowing smoothly through vessels.",
+        plainEnglish: "In other words, how thick or syrupy your blood is—the thicker it gets, the slower it flows.",
+        example: "After seven to eight hours of sleep without drinking anything, your plasma becomes concentrated and blood viscosity rises.",
+        vietnamese: "độ nhớt của máu (độ đặc của máu)"
+      },
+      {
+        term: "platelet aggregation",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "The clumping together of platelets in the bloodstream as part of the clot-formation process.",
+        plainEnglish: "In other words, tiny clotting cells sticking together to form a blood clot.",
+        example: "A study published in Thrombosis Research found that ginger significantly reduces platelet aggregation in healthy adults.",
+        vietnamese: "sự kết tập tiểu cầu"
+      },
+      {
+        term: "cofactor",
+        pos: "noun",
+        category: "Medical & Physiology",
+        definition: "A non-protein chemical compound or metallic ion required for an enzyme's biological activity during a biochemical reaction.",
+        plainEnglish: "In other words, an essential helper ingredient that an enzyme needs in order to do its job.",
+        example: "Many people think vitamin C is only for boosting immunity, but few know that vitamin C is a direct cofactor in nitric oxide synthesis.",
+        vietnamese: "đồng yếu tố (chất hỗ trợ trực tiếp phản ứng sinh hóa)"
+      },
+      {
+        term: "synergistically",
+        pos: "adverb",
+        category: "Academic & General",
+        definition: "In a manner where two or more agents interact to produce a combined effect greater than the sum of their separate effects.",
+        plainEnglish: "In other words, working together as a team to create a much stronger result than each part could manage alone.",
+        example: "These two sources of nitric oxide—one from food, one from nasal breathing—don't merely add together; they work synergistically.",
+        vietnamese: "theo cách cộng hưởng, tương hỗ nhau"
+      },
+      {
+        term: "paranasal sinuses",
+        pos: "noun phrase",
+        category: "Medical & Physiology",
+        definition: "A group of four paired air-filled spaces within the bones of the skull surrounding the nasal cavity.",
+        plainEnglish: "In other words, the hollow air pockets inside your skull around your nose that naturally produce nitric oxide.",
+        example: "Because your paranasal sinuses, the hollow cavities inside the skull surrounding your nose, produce nitric oxide on their own.",
+        vietnamese: "các xoang cạnh mũi (xoang mũi)"
+      },
+      {
+        term: "write off",
+        pos: "phrasal verb / idiom",
+        category: "Idioms & Expressions",
+        definition: "To dismiss something as insignificant, unchangeable, or not worth taking seriously.",
+        plainEnglish: "In other words, to brush a problem aside and stop trying to fix it because you assume nothing can be done.",
+        example: "...don't write it off as \"just getting old, it’s normal.\" Your body is sending a signal.",
+        vietnamese: "gạt đi, bỏ qua, mặc định cho qua"
+      }
+    ];
+
+    // =========================================================================
+    // 3. APPLICATION STATE MANAGEMENT
+    // =========================================================================
+    const state = {
+      currentView: 'overview', // 'overview' | 'section-1'..'section-12' | 'glossary'
+      globalLang: 'en',        // 'en' | 'vi'
+      overviewCardLangs: {},   // Per-card language override on Overview page
+      sectionHeadingLang: {},  // Per-section heading language override
+      cardFlipped: {},         // Per-paragraph card flip status: { "section-1-0": true/false }
+      glossaryRevealed: {},    // Per-term Vietnamese reveal status: { 0: true/false }
+      glossarySearch: '',
+      glossaryCategory: 'All'
+    };
+
+    // Initialize default language states
+    SECTIONS.forEach(sec => {
+      state.overviewCardLangs[sec.id] = 'en';
+      state.sectionHeadingLang[sec.id] = 'en';
+    });
+
+    // =========================================================================
+    // 4. THEME MANAGEMENT (LIGHT / DARK MODE)
+    // =========================================================================
+    function initTheme() {
+      const saved = localStorage.getItem('bilingual_app_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('bilingual_app_theme', isDark ? 'dark' : 'light');
+    }
+
+    // =========================================================================
+    // 5. ROUTING & NAVIGATION
+    // =========================================================================
+    function parseHash() {
+      const raw = window.location.hash.replace(/^#/, '').trim();
+      if (!raw || raw === 'overview') return 'overview';
+      if (raw === 'glossary') return 'glossary';
+      if (SECTIONS.some(s => s.id === raw)) return raw;
+      return 'overview';
+    }
+
+    function navigateTo(viewId) {
+      if (window.location.hash !== '#' + viewId) {
+        window.location.hash = '#' + viewId;
+      } else {
+        state.currentView = viewId;
+        renderApp();
+      }
+    }
+
+    function updateTopNav() {
+      const backBtn = document.getElementById('nav-back-btn');
+      const brandEl = document.getElementById('nav-brand');
+      const glossaryBtn = document.getElementById('nav-glossary-btn');
+      const langEnBtn = document.getElementById('global-lang-en');
+      const langViBtn = document.getElementById('global-lang-vi');
+
+      const isOverview = state.currentView === 'overview';
+      if (isOverview) {
+        backBtn.classList.add('hidden');
+        backBtn.classList.remove('inline-flex');
+        brandEl.classList.remove('hidden');
+        brandEl.classList.add('flex');
+      } else {
+        backBtn.classList.remove('hidden');
+        backBtn.classList.add('inline-flex');
+        brandEl.classList.add('hidden');
+        brandEl.classList.remove('flex');
+      }
+
+      // Highlight Glossary button if currently on Glossary page
+      if (state.currentView === 'glossary') {
+        glossaryBtn.classList.add('ring-2', 'ring-amber-500/60');
+      } else {
+        glossaryBtn.classList.remove('ring-2', 'ring-amber-500/60');
+      }
+
+      // Highlight Global EN/VI toggle
+      const activeClasses = ['bg-brand-600', 'text-white', 'shadow-sm'];
+      const inactiveClasses = ['text-slate-600', 'dark:text-slate-300', 'hover:text-slate-900', 'dark:hover:text-white'];
+
+      if (state.globalLang === 'en') {
+        langEnBtn.classList.add(...activeClasses);
+        langEnBtn.classList.remove(...inactiveClasses);
+        langViBtn.classList.remove(...activeClasses);
+        langViBtn.classList.add(...inactiveClasses);
+      } else {
+        langViBtn.classList.add(...activeClasses);
+        langViBtn.classList.remove(...inactiveClasses);
+        langEnBtn.classList.remove(...activeClasses);
+        langEnBtn.classList.add(...inactiveClasses);
+      }
+    }
+
+    function setGlobalLang(lang) {
+      state.globalLang = lang;
+      // Sync all overview cards, section headings, and reading flip cards
+      SECTIONS.forEach(sec => {
+        state.overviewCardLangs[sec.id] = lang;
+        state.sectionHeadingLang[sec.id] = lang;
+        sec.blocks.forEach((b, idx) => {
+          if (b.type !== 'subheading') {
+            state.cardFlipped[`${sec.id}-${idx}`] = (lang === 'vi');
+          }
+        });
+      });
+
+      // If on Overview, update cards in place smoothly; if on Section, flip cards smoothly without full re-render
+      updateTopNav();
+      if (state.currentView === 'overview') {
+        renderOverview();
+      } else if (state.currentView === 'glossary') {
+        GLOSSARY_TERMS.forEach((_, idx) => {
+          state.glossaryRevealed[idx] = (lang === 'vi');
+        });
+        renderGlossary();
+      } else {
+        syncSectionPageWithLang(state.currentView, lang);
+      }
+    }
+
+    function syncSectionPageWithLang(sectionId, lang) {
+      const sec = SECTIONS.find(s => s.id === sectionId);
+      if (!sec) return;
+      const titleEl = document.getElementById('section-main-title');
+      const titleBadgeEl = document.getElementById('section-title-lang-btn');
+      if (titleEl) {
+        titleEl.textContent = lang === 'en' ? sec.titleEn : sec.titleVi;
+        titleEl.classList.remove('heading-fade');
+        void titleEl.offsetWidth;
+        titleEl.classList.add('heading-fade');
+      }
+      if (titleBadgeEl) {
+        titleBadgeEl.textContent = lang === 'en' ? 'Switch Title to VI' : 'Chuyển tiêu đề sang EN';
+      }
+
+      // Sync subheadings
+      document.querySelectorAll('[data-subheading-en]').forEach(el => {
+        el.textContent = lang === 'en' ? el.getAttribute('data-subheading-en') : el.getAttribute('data-subheading-vi');
+      });
+
+      // Smoothly flip all paragraph cards
+      document.querySelectorAll('.flip-card-inner').forEach(cardEl => {
+        if (lang === 'vi') {
+          cardEl.classList.add('is-flipped');
+          cardEl.setAttribute('aria-pressed', 'true');
+        } else {
+          cardEl.classList.remove('is-flipped');
+          cardEl.setAttribute('aria-pressed', 'false');
+        }
+      });
+
+      updateFlipAllButtonLabel(sectionId);
+    }
+
+    // =========================================================================
+    // 6. VIEW 1: TITLE & NAVIGATION HUB (OVERVIEW)
+    // =========================================================================
+    function renderOverview() {
+      const root = document.getElementById('app-root');
+
+      const sectionCardsHtml = SECTIONS.map((sec) => {
+        const cardLang = state.overviewCardLangs[sec.id] || state.globalLang;
+        const isVi = cardLang === 'vi';
+        const displayTitle = isVi ? sec.titleVi : sec.titleEn;
+        const displayTag = isVi ? sec.tagVi : sec.tagEn;
+        const paraCount = sec.blocks.filter(b => b.type !== 'subheading').length;
+        const paraLabel = isVi ? `${paraCount} đoạn tương tác` : `${paraCount} interactive cards`;
+
+        return `
+          <article
+            data-section-card="${sec.id}"
+            role="button"
+            tabindex="0"
+            class="group relative flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-brand-400 dark:hover:border-brand-500 transition-all duration-300 cursor-pointer"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center px-2.5 py-0.5 rounded-lg text-xs font-bold bg-brand-50 text-brand-700 dark:bg-brand-950 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70">
+                    ${sec.badge}
+                  </span>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400" data-card-tag="${sec.id}">
+                    ${displayTag}
+                  </span>
+                </div>
+
+                <!-- Corner EN/VI Toggle Button (stops propagation!) -->
+                <button
+                  type="button"
+                  data-toggle-card-lang="${sec.id}"
+                  class="relative z-10 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition-colors duration-200 cursor-pointer ${
+                    isVi
+                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800'
+                      : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:border-slate-700'
+                  }"
+                  aria-label="Toggle heading language between English and Vietnamese"
+                  title="Toggle heading EN / VI"
+                >
+                  <span>${isVi ? 'VI' : 'EN'}</span>
+                  <span class="opacity-60">⇄</span>
+                  <span class="opacity-60">${isVi ? 'EN' : 'VI'}</span>
+                </button>
+              </div>
+
+              <h2
+                data-card-title="${sec.id}"
+                class="font-serif text-xl sm:text-[21px] font-bold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-brand-700 dark:group-hover:text-brand-300 transition-colors duration-200"
+              >
+                ${displayTitle}
+              </h2>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
+              <span data-card-meta="${sec.id}">${paraLabel}</span>
+              <span class="inline-flex items-center gap-1 font-semibold text-brand-600 dark:text-brand-400 group-hover:translate-x-1 transition-transform duration-200">
+                ${isVi ? 'Đọc ngay' : 'Read section'} →
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      root.innerHTML = `
+        <div class="view-enter space-y-10">
+          <!-- Hero Bilingual Header -->
+          <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-800 via-brand-900 to-slate-900 text-white p-7 sm:p-10 shadow-lg">
+            <div class="relative z-10 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs sm:text-sm font-semibold tracking-wide text-brand-100">
+                <span>EN-01 &amp; SRT-VN</span>
+                <span aria-hidden="true">•</span>
+                <span>12 Sections · 32 Glossary Terms</span>
+              </div>
+
+              <div class="space-y-2">
+                <h1 class="font-serif text-3xl sm:text-4xl md:text-[42px] font-bold leading-tight tracking-tight text-white">
+                  ${DOCUMENT_META.titleEn}
+                </h1>
+                <p class="text-base sm:text-lg text-brand-200 font-medium italic">
+                  ${DOCUMENT_META.subtitleEn}
+                </p>
+              </div>
+
+              <div class="h-px bg-white/20 my-4"></div>
+
+              <div class="space-y-1.5">
+                <p class="font-serif text-xl sm:text-2xl md:text-[26px] font-semibold leading-snug text-brand-50">
+                  ${DOCUMENT_META.titleVi}
+                </p>
+                <p class="text-sm sm:text-base text-brand-200/90 italic">
+                  ${DOCUMENT_META.subtitleVi}
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Featured Glossary Quick Access Banner -->
+          <section
+            id="overview-glossary-banner"
+            role="button"
+            tabindex="0"
+            class="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/40 dark:to-slate-900 border border-amber-200/90 dark:border-amber-800/60 shadow-sm hover:shadow-md hover:border-amber-400 dark:hover:border-amber-600 transition-all duration-300 cursor-pointer"
+          >
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                <span>B2 / C1 Language Study</span>
+                <span>•</span>
+                <span>${GLOSSARY_TERMS.length} Terms</span>
+              </div>
+              <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white group-hover:text-amber-800 dark:group-hover:text-amber-200 transition-colors">
+                Interactive Learner Glossary · Từ vựng chuyên ngành
+              </h2>
+              <p class="text-base text-slate-600 dark:text-slate-300">
+                Explore medical concepts, academic vocabulary, and idioms from the transcript with plain-English explanations, contextual quotes, and toggleable Vietnamese meanings.
+              </p>
+            </div>
+            <span class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm sm:text-base bg-amber-600 hover:bg-amber-700 text-white shadow-sm group-hover:translate-x-0.5 transition-all">
+              Open Glossary →
+            </span>
+          </section>
+
+          <!-- Section Grid -->
+          <section aria-label="Document Sections">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+              <div>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+                  ${state.globalLang === 'vi' ? 'Các phần nội dung' : 'Document Sections'}
+                </h2>
+                <p class="text-base text-slate-600 dark:text-slate-400 mt-1">
+                  ${state.globalLang === 'vi'
+                    ? 'Nhấn nút EN ⇄ VI ở góc thẻ để đổi tiêu đề, hoặc nhấn vào thẻ để mở trang đọc.'
+                    : 'Use the corner EN ⇄ VI button to flip a heading, or click any card to open its reading view.'}
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              ${sectionCardsHtml}
+            </div>
+          </section>
+        </div>
+      `;
+
+      // Bind Glossary Banner Click
+      const banner = document.getElementById('overview-glossary-banner');
+      banner.addEventListener('click', () => navigateTo('glossary'));
+      banner.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          navigateTo('glossary');
+        }
+      });
+
+      // Bind Card Navigation & Corner Language Toggles
+      document.querySelectorAll('[data-section-card]').forEach(card => {
+        const secId = card.getAttribute('data-section-card');
+        card.addEventListener('click', () => navigateTo(secId));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            navigateTo(secId);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-toggle-card-lang]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const secId = btn.getAttribute('data-toggle-card-lang');
+          const sec = SECTIONS.find(s => s.id === secId);
+          if (!sec) return;
+          const nextLang = state.overviewCardLangs[secId] === 'vi' ? 'en' : 'vi';
+          state.overviewCardLangs[secId] = nextLang;
+
+          // Update only this card smoothly without reloading the whole grid
+          const isVi = nextLang === 'vi';
+          const titleEl = document.querySelector(`[data-card-title="${secId}"]`);
+          const tagEl = document.querySelector(`[data-card-tag="${secId}"]`);
+          const metaEl = document.querySelector(`[data-card-meta="${secId}"]`);
+          const paraCount = sec.blocks.filter(b => b.type !== 'subheading').length;
+
+          if (titleEl) {
+            titleEl.textContent = isVi ? sec.titleVi : sec.titleEn;
+            titleEl.classList.remove('heading-fade');
+            void titleEl.offsetWidth;
+            titleEl.classList.add('heading-fade');
+          }
+          if (tagEl) tagEl.textContent = isVi ? sec.tagVi : sec.tagEn;
+          if (metaEl) metaEl.textContent = isVi ? `${paraCount} đoạn tương tác` : `${paraCount} interactive cards`;
+
+          btn.innerHTML = `<span>${isVi ? 'VI' : 'EN'}</span><span class="opacity-60">⇄</span><span class="opacity-60">${isVi ? 'EN' : 'VI'}</span>`;
+          if (isVi) {
+            btn.className = 'relative z-10 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition-colors duration-200 cursor-pointer bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800';
+          } else {
+            btn.className = 'relative z-10 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition-colors duration-200 cursor-pointer bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:border-slate-700';
+          }
+        });
+      });
+    }
+
+    // =========================================================================
+    // 7. VIEWS 2..N: SECTION READING PAGES
+    // =========================================================================
+    function updateFlipAllButtonLabel(sectionId) {
+      const btn = document.getElementById('flip-all-cards-btn');
+      if (!btn) return;
+      const sec = SECTIONS.find(s => s.id === sectionId);
+      if (!sec) return;
+      const cardKeys = sec.blocks
+        .map((b, idx) => (b.type !== 'subheading' ? `${sec.id}-${idx}` : null))
+        .filter(Boolean);
+      const allFlipped = cardKeys.every(k => !!state.cardFlipped[k]);
+      btn.textContent = allFlipped ? 'Show All in English (EN)' : 'Reveal All in Vietnamese (VI)';
+    }
+
+    function renderSection(sectionId) {
+      const root = document.getElementById('app-root');
+      const secIndex = SECTIONS.findIndex(s => s.id === sectionId);
+      const sec = SECTIONS[secIndex];
+      if (!sec) {
+        navigateTo('overview');
+        return;
+      }
+
+      const headingLang = state.sectionHeadingLang[sec.id] || state.globalLang;
+      const isHeadingVi = headingLang === 'vi';
+
+      const prevSec = secIndex > 0 ? SECTIONS[secIndex - 1] : null;
+      const nextSec = secIndex < SECTIONS.length - 1 ? SECTIONS[secIndex + 1] : null;
+
+      let cardCounter = 0;
+
+      const blocksHtml = sec.blocks.map((block, idx) => {
+        if (block.type === 'subheading') {
+          return `
+            <div class="pt-6 pb-2 flex items-center gap-3">
+              <div class="h-6 w-1.5 rounded-full bg-brand-600 dark:bg-brand-400 shrink-0"></div>
+              <h2
+                class="font-serif text-2xl sm:text-[26px] font-bold text-slate-900 dark:text-white leading-snug"
+                data-subheading-en="${block.en.replace(/"/g, '&quot;')}"
+                data-subheading-vi="${block.vi.replace(/"/g, '&quot;')}"
+              >
+                ${isHeadingVi ? block.vi : block.en}
+              </h2>
+            </div>
+          `;
+        }
+
+        cardCounter += 1;
+        const cardKey = `${sec.id}-${idx}`;
+        if (typeof state.cardFlipped[cardKey] === 'undefined') {
+          state.cardFlipped[cardKey] = (state.globalLang === 'vi');
+        }
+        const isFlipped = !!state.cardFlipped[cardKey];
+
+        const prefixBadge = block.type === 'bullet'
+          ? `<span class="inline-block w-2.5 h-2.5 rounded-full bg-brand-500 dark:bg-brand-400 mr-2.5 align-middle shrink-0"></span>`
+          : block.type === 'step'
+          ? `<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-600 text-white text-sm font-bold mr-3 shrink-0">${block.stepNum}</span>`
+          : '';
+
+        const contentLayoutClass = (block.type === 'bullet' || block.type === 'step')
+          ? 'flex items-start'
+          : '';
+
+        return `
+          <div class="flip-scene">
+            <div
+              class="flip-card-inner cursor-pointer rounded-2xl ${isFlipped ? 'is-flipped' : ''}"
+              data-flip-card="${cardKey}"
+              role="button"
+              tabindex="0"
+              aria-pressed="${isFlipped ? 'true' : 'false'}"
+              aria-label="Interactive bilingual paragraph ${cardCounter}. Click to flip between English and Vietnamese."
+            >
+              <!-- FRONT FACE: ENGLISH -->
+              <div class="flip-face flip-face-front p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-brand-300 dark:hover:border-brand-700 transition-colors duration-200">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-extrabold tracking-wider bg-brand-100 text-brand-800 dark:bg-brand-950 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
+                      EN
+                    </span>
+                    <span class="text-xs font-medium text-slate-400 dark:text-slate-500">
+                      #${cardCounter}
+                    </span>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs sm:text-sm font-semibold text-brand-700 bg-brand-50 dark:text-brand-300 dark:bg-brand-950/60 border border-brand-200/70 dark:border-brand-800/60">
+                    <span>Xem Tiếng Việt</span>
+                    <span aria-hidden="true">↻</span>
+                  </span>
+                </div>
+
+                <div class="text-[19px] sm:text-[20px] leading-[1.75] text-slate-800 dark:text-slate-100 ${contentLayoutClass}">
+                  ${prefixBadge}
+                  <div class="flex-1">${block.en}</div>
+                </div>
+              </div>
+
+              <!-- BACK FACE: VIETNAMESE -->
+              <div class="flip-face flip-face-back p-6 sm:p-8 rounded-2xl bg-emerald-50/70 dark:bg-slate-900 border-2 border-emerald-300/90 dark:border-emerald-700/70 shadow-sm hover:shadow-md transition-colors duration-200">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-extrabold tracking-wider bg-emerald-600 text-white">
+                      VI
+                    </span>
+                    <span class="text-xs font-medium text-emerald-700/70 dark:text-emerald-400/70">
+                      #${cardCounter}
+                    </span>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs sm:text-sm font-semibold text-emerald-800 bg-emerald-100/80 dark:text-emerald-200 dark:bg-emerald-950/80 border border-emerald-300/70 dark:border-emerald-800">
+                    <span>Show English</span>
+                    <span aria-hidden="true">↻</span>
+                  </span>
+                </div>
+
+                <div class="text-[19px] sm:text-[20px] leading-[1.75] text-slate-900 dark:text-slate-100 ${contentLayoutClass}">
+                  ${prefixBadge}
+                  <div class="flex-1">${block.vi}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      root.innerHTML = `
+        <div class="view-enter space-y-6">
+          <!-- Section Page Header -->
+          <div class="pb-6 border-b border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-brand-100 text-brand-800 dark:bg-brand-950 dark:text-brand-300">
+                <span>Section ${sec.badge} of ${SECTIONS.length}</span>
+                <span>•</span>
+                <span>${isHeadingVi ? sec.tagVi : sec.tagEn}</span>
+              </span>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <button
+                  id="section-title-lang-btn"
+                  type="button"
+                  class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                >
+                  ${isHeadingVi ? 'Chuyển tiêu đề sang EN' : 'Switch Title to VI'}
+                </button>
+                <button
+                  id="flip-all-cards-btn"
+                  type="button"
+                  class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition-colors cursor-pointer"
+                >
+                  Reveal All in Vietnamese (VI)
+                </button>
+              </div>
+            </div>
+
+            <h1 id="section-main-title" class="font-serif text-3xl sm:text-4xl font-bold leading-tight text-slate-900 dark:text-white">
+              ${isHeadingVi ? sec.titleVi : sec.titleEn}
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-500 dark:text-slate-400">
+              Tap or click any paragraph card below to smoothly flip between English and Vietnamese.
+            </p>
+          </div>
+
+          <!-- Interactive Paragraph Cards -->
+          <div class="space-y-5">
+            ${blocksHtml}
+          </div>
+
+          <!-- Section Bottom Pagination -->
+          <nav class="pt-8 mt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4" aria-label="Section Pagination">
+            ${prevSec ? `
+              <button
+                type="button"
+                data-nav-target="${prevSec.id}"
+                class="flex-1 text-left p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-400 dark:hover:border-brand-500 transition-all cursor-pointer group"
+              >
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">← Previous Section</div>
+                <div class="font-semibold text-base text-slate-800 dark:text-slate-100 group-hover:text-brand-600 dark:group-hover:text-brand-400 line-clamp-1">
+                  ${state.globalLang === 'vi' ? prevSec.titleVi : prevSec.titleEn}
+                </div>
+              </button>
+            ` : `
+              <button
+                type="button"
+                data-nav-target="overview"
+                class="flex-1 text-left p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-400 dark:hover:border-brand-500 transition-all cursor-pointer group"
+              >
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">← Return</div>
+                <div class="font-semibold text-base text-slate-800 dark:text-slate-100 group-hover:text-brand-600 dark:group-hover:text-brand-400">
+                  Back to Overview Hub
+                </div>
+              </button>
+            `}
+
+            ${nextSec ? `
+              <button
+                type="button"
+                data-nav-target="${nextSec.id}"
+                class="flex-1 text-right p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-400 dark:hover:border-brand-500 transition-all cursor-pointer group"
+              >
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Next Section →</div>
+                <div class="font-semibold text-base text-slate-800 dark:text-slate-100 group-hover:text-brand-600 dark:group-hover:text-brand-400 line-clamp-1">
+                  ${state.globalLang === 'vi' ? nextSec.titleVi : nextSec.titleEn}
+                </div>
+              </button>
+            ` : `
+              <button
+                type="button"
+                data-nav-target="glossary"
+                class="flex-1 text-right p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 hover:border-amber-400 transition-all cursor-pointer group"
+              >
+                <div class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300 mb-1">Final Page →</div>
+                <div class="font-semibold text-base text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-200">
+                  Interactive Learner Glossary (${GLOSSARY_TERMS.length} Terms)
+                </div>
+              </button>
+            `}
+          </nav>
+        </div>
+      `;
+
+      updateFlipAllButtonLabel(sec.id);
+
+      // Bind inline Section Title EN/VI toggle
+      document.getElementById('section-title-lang-btn').addEventListener('click', () => {
+        const nextLang = state.sectionHeadingLang[sec.id] === 'vi' ? 'en' : 'vi';
+        state.sectionHeadingLang[sec.id] = nextLang;
+        const titleEl = document.getElementById('section-main-title');
+        const btnEl = document.getElementById('section-title-lang-btn');
+        titleEl.textContent = nextLang === 'vi' ? sec.titleVi : sec.titleEn;
+        titleEl.classList.remove('heading-fade');
+        void titleEl.offsetWidth;
+        titleEl.classList.add('heading-fade');
+        btnEl.textContent = nextLang === 'vi' ? 'Chuyển tiêu đề sang EN' : 'Switch Title to VI';
+
+        document.querySelectorAll('[data-subheading-en]').forEach(el => {
+          el.textContent = nextLang === 'vi'
+            ? el.getAttribute('data-subheading-vi')
+            : el.getAttribute('data-subheading-en');
+        });
+      });
+
+      // Bind Flip All button
+      document.getElementById('flip-all-cards-btn').addEventListener('click', () => {
+        const cardKeys = sec.blocks
+          .map((b, idx) => (b.type !== 'subheading' ? `${sec.id}-${idx}` : null))
+          .filter(Boolean);
+        const allFlipped = cardKeys.every(k => !!state.cardFlipped[k]);
+        const targetFlip = !allFlipped;
+
+        cardKeys.forEach(k => {
+          state.cardFlipped[k] = targetFlip;
+        });
+
+        document.querySelectorAll('.flip-card-inner').forEach(el => {
+          el.classList.toggle('is-flipped', targetFlip);
+          el.setAttribute('aria-pressed', targetFlip ? 'true' : 'false');
+        });
+        updateFlipAllButtonLabel(sec.id);
+      });
+
+      // Bind individual interactive paragraph cards
+      document.querySelectorAll('[data-flip-card]').forEach(cardEl => {
+        const key = cardEl.getAttribute('data-flip-card');
+        const toggleCard = () => {
+          const nextState = !state.cardFlipped[key];
+          state.cardFlipped[key] = nextState;
+          cardEl.classList.toggle('is-flipped', nextState);
+          cardEl.setAttribute('aria-pressed', nextState ? 'true' : 'false');
+          updateFlipAllButtonLabel(sec.id);
+        };
+        cardEl.addEventListener('click', toggleCard);
+        cardEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleCard();
+          }
+        });
+      });
+
+      // Bind pagination buttons
+      document.querySelectorAll('[data-nav-target]').forEach(btn => {
+        btn.addEventListener('click', () => navigateTo(btn.getAttribute('data-nav-target')));
+      });
+    }
+
+    // =========================================================================
+    // 8. FINAL PAGE: INTERACTIVE LEARNER GLOSSARY
+    // =========================================================================
+    function highlightTermInQuote(quote, term) {
+      const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${escaped}\\w*)`, 'gi');
+      return quote.replace(
+        regex,
+        '<mark class="bg-amber-200/70 dark:bg-amber-500/30 text-slate-900 dark:text-amber-100 px-1 rounded font-semibold">$1</mark>'
+      );
+    }
+
+    function renderGlossary() {
+      const root = document.getElementById('app-root');
+      const categories = ['All', 'Medical & Physiology', 'Academic & General', 'Nutrition & Lifestyle', 'Idioms & Expressions'];
+
+      const filtered = GLOSSARY_TERMS.map((item, idx) => ({ ...item, idx })).filter(item => {
+        const matchesCat = state.glossaryCategory === 'All' || item.category === state.glossaryCategory;
+        const q = state.glossarySearch.trim().toLowerCase();
+        const matchesQuery = !q ||
+          item.term.toLowerCase().includes(q) ||
+          item.definition.toLowerCase().includes(q) ||
+          item.plainEnglish.toLowerCase().includes(q) ||
+          item.vietnamese.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      const allRevealed = filtered.length > 0 && filtered.every(item => !!state.glossaryRevealed[item.idx]);
+
+      const categoryPillsHtml = categories.map(cat => {
+        const active = state.glossaryCategory === cat;
+        return `
+          <button
+            type="button"
+            data-glossary-cat="${cat}"
+            class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition-colors cursor-pointer ${
+              active
+                ? 'bg-brand-600 text-white border-brand-600 shadow-sm'
+                : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-brand-400'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+
+      const cardsHtml = filtered.length === 0
+        ? `
+          <div class="p-10 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400">
+            No vocabulary terms match your search. Try a different keyword or select "All".
+          </div>
+        `
+        : filtered.map(item => {
+            const isOpen = !!state.glossaryRevealed[item.idx];
+            return `
+              <article class="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow duration-200 space-y-5">
+                <div class="space-y-4">
+                  <!-- 1. Target Term & POS -->
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <div class="flex flex-wrap items-baseline gap-2.5">
+                      <h3 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">
+                        ${item.term}
+                      </h3>
+                      <span class="px-2.5 py-0.5 rounded-md text-xs font-bold italic bg-brand-50 text-brand-700 dark:bg-brand-950 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70">
+                        ${item.pos}
+                      </span>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-400 dark:text-slate-500">
+                      ${item.category}
+                    </span>
+                  </div>
+
+                  <!-- 2. Academic / Contextual Definition -->
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">
+                      Definition
+                    </div>
+                    <p class="text-[18px] leading-relaxed text-slate-800 dark:text-slate-100">
+                      ${item.definition}
+                    </p>
+                  </div>
+
+                  <!-- 3. Plain-English Explanation -->
+                  <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70">
+                    <div class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300 mb-1">
+                      Plain-English Explanation
+                    </div>
+                    <p class="text-[17px] leading-relaxed text-slate-700 dark:text-slate-200">
+                      ${item.plainEnglish}
+                    </p>
+                  </div>
+
+                  <!-- 4. Example in Context -->
+                  <blockquote class="pl-4 border-l-4 border-amber-400 dark:border-amber-500/80 text-[17px] leading-relaxed italic text-slate-600 dark:text-slate-300">
+                    “${highlightTermInQuote(item.example, item.term)}”
+                  </blockquote>
+                </div>
+
+                <!-- 5. Vietnamese Equivalent Toggle -->
+                <div class="pt-2">
+                  <button
+                    type="button"
+                    data-reveal-vi="${item.idx}"
+                    aria-expanded="${isOpen ? 'true' : 'false'}"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-colors duration-200 cursor-pointer ${
+                      isOpen
+                        ? 'bg-emerald-600 text-white hover:bg-emerald-700'
+                        : 'bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800 dark:hover:bg-emerald-900/60'
+                    }"
+                  >
+                    <span>${isOpen ? 'Hide Vietnamese · Ẩn nghĩa' : 'Reveal Vietnamese · Xem nghĩa'}</span>
+                    <span aria-hidden="true">${isOpen ? '▲' : '▼'}</span>
+                  </button>
+
+                  <div id="vi-panel-${item.idx}" class="vi-reveal-panel ${isOpen ? 'open' : ''}">
+                    <div class="vi-reveal-inner">
+                      <div class="mt-3 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/80">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 block mb-0.5">
+                          Vietnamese Equivalent · Nghĩa tiếng Việt
+                        </span>
+                        <span class="text-lg font-bold text-emerald-950 dark:text-emerald-100">
+                          ${item.vietnamese}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('');
+
+      root.innerHTML = `
+        <div class="view-enter space-y-7">
+          <!-- Glossary Header -->
+          <div class="pb-6 border-b border-slate-200 dark:border-slate-800 space-y-3">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+              <span>B2 / C1 Vocabulary Lab</span>
+              <span>•</span>
+              <span>${GLOSSARY_TERMS.length} Curated Terms</span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white leading-tight">
+              Interactive Learner Glossary
+            </h1>
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400">
+              Master specialized medical terminology, academic expressions, and idioms from Dr. Nguyen Minh Tam’s talk. Test your comprehension first, then reveal the Vietnamese equivalent.
+            </p>
+          </div>
+
+          <!-- Search & Filter Controls -->
+          <div class="space-y-4">
+            <div class="flex flex-col sm:flex-row gap-3">
+              <div class="relative flex-1">
+                <input
+                  id="glossary-search-input"
+                  type="search"
+                  value="${state.glossarySearch.replace(/"/g, '&quot;')}"
+                  placeholder="Search English term, definition, or Vietnamese..."
+                  class="w-full pl-11 pr-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-base text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all"
+                />
+                <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                </svg>
+              </div>
+
+              <button
+                id="glossary-reveal-all-btn"
+                type="button"
+                class="shrink-0 px-4 py-3 rounded-xl text-sm font-bold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-colors cursor-pointer"
+              >
+                ${allRevealed ? 'Hide All Vietnamese' : 'Reveal All Vietnamese'}
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              ${categoryPillsHtml}
+            </div>
+          </div>
+
+          <!-- Glossary Cards List -->
+          <div class="grid grid-cols-1 gap-5">
+            ${cardsHtml}
+          </div>
+        </div>
+      `;
+
+      // Bind Search Input (preserve focus & cursor position)
+      const searchInput = document.getElementById('glossary-search-input');
+      searchInput.addEventListener('input', (e) => {
+        state.glossarySearch = e.target.value;
+        const pos = e.target.selectionStart;
+        renderGlossary();
+        const nextInput = document.getElementById('glossary-search-input');
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(pos, pos);
+        }
+      });
+
+      // Bind Category Filters
+      document.querySelectorAll('[data-glossary-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.glossaryCategory = btn.getAttribute('data-glossary-cat');
+          renderGlossary();
+        });
+      });
+
+      // Bind Reveal All / Hide All
+      document.getElementById('glossary-reveal-all-btn').addEventListener('click', () => {
+        const nextState = !allRevealed;
+        filtered.forEach(item => {
+          state.glossaryRevealed[item.idx] = nextState;
+        });
+        renderGlossary();
+      });
+
+      // Bind Individual Vietnamese Reveal Toggles (smooth transition without full re-render)
+      document.querySelectorAll('[data-reveal-vi]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-reveal-vi'));
+          const nextOpen = !state.glossaryRevealed[idx];
+          state.glossaryRevealed[idx] = nextOpen;
+
+          const panel = document.getElementById(`vi-panel-${idx}`);
+          if (panel) panel.classList.toggle('open', nextOpen);
+          btn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+          btn.innerHTML = `<span>${nextOpen ? 'Hide Vietnamese · Ẩn nghĩa' : 'Reveal Vietnamese · Xem nghĩa'}</span><span aria-hidden="true">${nextOpen ? '▲' : '▼'}</span>`;
+          btn.className = nextOpen
+            ? 'w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-colors duration-200 cursor-pointer bg-emerald-600 text-white hover:bg-emerald-700'
+            : 'w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-colors duration-200 cursor-pointer bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800 dark:hover:bg-emerald-900/60';
+        });
+      });
+    }
+
+    // =========================================================================
+    // 9. MAIN RENDER DISPATCHER & EVENT WIRING
+    // =========================================================================
+    function renderApp() {
+      updateTopNav();
+      if (state.currentView === 'overview') {
+        renderOverview();
+      } else if (state.currentView === 'glossary') {
+        renderGlossary();
+      } else {
+        renderSection(state.currentView);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function initApp() {
+      initTheme();
+
+      // Persistent Header Listeners
+      document.getElementById('nav-back-btn').addEventListener('click', () => navigateTo('overview'));
+      document.getElementById('nav-glossary-btn').addEventListener('click', () => navigateTo('glossary'));
+      document.getElementById('theme-toggle-btn').addEventListener('click', toggleTheme);
+      document.getElementById('global-lang-en').addEventListener('click', () => setGlobalLang('en'));
+      document.getElementById('global-lang-vi').addEventListener('click', () => setGlobalLang('vi'));
+
+      // Hash Router Listener
+      window.addEventListener('hashchange', () => {
+        state.currentView = parseHash();
+        renderApp();
+      });
+
+      // Initial Load
+      state.currentView = parseHash();
+      renderApp();
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
