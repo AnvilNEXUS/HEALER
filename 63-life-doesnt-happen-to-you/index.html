@@ -337,7 +337,7 @@
     }
 
     /* ==========================================================================
-       5. OVERVIEW HUB PAGE
+       5. OVERVIEW HUB & PILLAR BANNERS
        ========================================================================== */
     .hero-banner-wrap {
       width: 100%;
@@ -364,6 +364,29 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    /* Clean frameless rendering once banner artwork loads (prevents double border) */
+    .hero-banner-wrap.banner-loaded,
+    .section-banner-wrap {
+      aspect-ratio: auto;
+      min-height: 0;
+      border: none;
+      background: transparent;
+      box-shadow: none;
+      overflow: visible;
+    }
+
+    .section-banner-wrap {
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-banner-wrap.banner-loaded .hero-banner-img,
+    .section-banner-wrap .hero-banner-img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-md);
+      object-fit: contain;
     }
 
     .hero-banner-placeholder {
@@ -1400,6 +1423,8 @@
           titleEn: "Pillar I: Alignment, Signs, Vibration, & Cosmic Memory",
           titleVi: "Trụ Cột I: Căn Chỉnh, Dấu Hiệu, Rung Động & Trường Ghi Nhớ",
           subtitleMeta: "Covers: Prologue (00:00:04), Part 1 (00:00:54), Part 2 (00:07:05), Part 3 (00:12:15), Part 12 (00:55:35), Part 31 (02:24:06) — 26.6 minutes",
+          banner: "banner-pillars-1-2.png",
+          bannerAlt: "Pillars I & II: Alignment, The Mirror of Reality & Inner Architecture",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -1500,6 +1525,8 @@
           titleEn: "Pillar II: The Mirror of Reality, the Subconscious, & Thought Architecture",
           titleVi: "Trụ Cột II: Tấm Gương Thực Tại, Tiềm Thức & Kiến Trúc Tư Duy",
           subtitleMeta: "Covers: Part 4 (00:17:11), Part 9 (00:41:54, repeated 00:46:25), Part 11 (00:50:51), Part 28 (02:10:22, repeated 02:15:02) — 18.9 unique minutes (+ 9.1 minutes duplicate audio)",
+          banner: "banner-pillars-1-2.png",
+          bannerAlt: "Pillars I & II: Alignment, The Mirror of Reality & Inner Architecture",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -1633,6 +1660,8 @@
           titleEn: "Pillar III: The Inner Observer, Stillness, & Embodied Wisdom",
           titleVi: "Trụ Cột III: Quan Sát Viên Nội Tâm, Sự Im Lặng & Dòng Chảy Trí Tuệ",
           subtitleMeta: "Covers: Part 5 (00:22:10), Part 13 (01:00:11), Part 14 (01:04:51), Part 18 (01:23:50), Part 33 (02:33:56) — 23.3 minutes",
+          banner: "banner-pillars-3-4.png",
+          bannerAlt: "Pillars III & IV: The Inner Observer, Surrender, Stillness & Natural Timing",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -1729,6 +1758,8 @@
           titleEn: "Pillar IV: Surrender, Effortless Flow, Karma, & Natural Timing",
           titleVi: "Trụ Cột IV: Sự Đầu Hàng, Thuận Dòng, Nghiệp Quả & Nhịp Điệu Thời Gian",
           subtitleMeta: "Covers: Part 6 (00:26:47), Part 7 (00:31:42), Part 8 (00:36:44), Part 16 (01:14:20), Part 20 (01:33:40) — 24.4 minutes",
+          banner: "banner-pillars-3-4.png",
+          bannerAlt: "Pillars III & IV: The Inner Observer, Surrender, Stillness & Natural Timing",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -1829,6 +1860,8 @@
           titleEn: "Pillar V: Presence, Slow Living, Impermanence, Gratitude, & Forgiveness",
           titleVi: "Trụ Cột V: Tỉnh Thức, Sống Chậm, Vô Thường, Biết Ơn & Tha Thứ",
           subtitleMeta: "Covers: Part 19 (01:28:41), Part 21 (01:38:14), Part 22 (01:43:16), Part 25 (01:57:04), Part 26 (02:01:32), Part 27 (02:05:56) — 28.1 minutes (largest thematic share)",
+          banner: "banner-pillars-5-6.png",
+          bannerAlt: "Pillars V & VI: Presence, Gratitude, Love & Returning to the Source",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -1940,6 +1973,8 @@
           titleEn: "Pillar VI: Unconditional Love, Purpose, Non-Dual Unity, & Returning to the Source",
           titleVi: "Trụ Cột VI: Tình Yêu, Mục Đích Sống, Sự Thống Nhất & Trở Về Nguồn Sáng",
           subtitleMeta: "Covers: Part 15 (01:09:31), Part 17 (01:19:03), Part 23 (01:48:00), Part 24 [mislabeled \"Part 20\"] (01:52:35), Part 30 (02:19:41), Part 32 (02:28:59) — 28.0 minutes",
+          banner: "banner-pillars-5-6.png",
+          bannerAlt: "Pillars V & VI: Presence, Gratitude, Love & Returning to the Source",
           blocks: [
             { type: "subheading", en: "Thematic Synthesis", vi: "Tổng Hợp Nội Dung" },
             {
@@ -2651,13 +2686,13 @@
 
       appEl.innerHTML = `
         <div class="view-container">
-          <!-- 6:1 HORIZONTAL BANNER PLACEHOLDER (cover.png in root directory) -->
+          <!-- 6:1 HORIZONTAL BANNER (cover.png in root directory) -->
           <div class="hero-banner-wrap" id="bannerWrap">
             <img
               src="cover.png"
               alt="Banner artwork for When You Realize Life Doesn't Happen to You, It Happens From You"
               class="hero-banner-img"
-              onload="document.getElementById('bannerPlaceholder').style.display='none'"
+              onload="document.getElementById('bannerPlaceholder').style.display='none'; document.getElementById('bannerWrap').classList.add('banner-loaded');"
               onerror="this.style.display='none'"
             />
             <div class="hero-banner-placeholder" id="bannerPlaceholder">
@@ -2897,8 +2932,21 @@
 
       const hasFlipCards = sec.blocks.some(b => ["paragraph", "quote", "callout"].includes(b.type));
 
+      const bannerHtml = sec.banner ? `
+        <div class="hero-banner-wrap section-banner-wrap">
+          <img
+            src="${sec.banner}"
+            alt="${escapeAttr(sec.bannerAlt || sec.titleEn)}"
+            class="hero-banner-img"
+            loading="lazy"
+            onerror="this.parentElement.style.display='none'"
+          />
+        </div>
+      ` : "";
+
       appEl.innerHTML = `
         <div class="view-container">
+          ${bannerHtml}
           <section class="page-header-card">
             <div class="page-header-top">
               <span class="page-badge">${sec.badge}</span>
